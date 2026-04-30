@@ -1,0 +1,42 @@
+{
+  "university_key": "akureyri",
+  "documents_crawled": 4,
+  "documents_extracted": 4,
+  "evidence_fields": 8,
+  "completeness_score": 0.5507,
+  "confidence_score": 0.24999999999999997,
+  "manual_review_flag": true,
+  "quality_gate_passed": true,
+  "quality_gate_failures": [],
+  "model_routing": {
+    "available_models": [
+      "llama-3.1-8b-instant",
+      "llama-3.3-70b-versatile",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "extraction": {
+      "normalizer_model": "llama-3.1-8b-instant",
+      "ambiguity_model": "llama-3.3-70b-versatile",
+      "ambiguity_confidence_threshold": 0.72
+    },
+    "translation": {
+      "cheap_model": "llama-3.1-8b-instant",
+      "hard_language_model": "llama-3.3-70b-versatile"
+    }
+  },
+  "llm_recovery": {
+    "provider": "openrouter",
+    "stage": "fallback",
+    "reason": "openrouter_success",
+    "attempted_fields": [
+      "financials.tuition_international",
+      "financials.tuition_domestic",
+      "admissions.application_deadline",
+      "admissions.international_students.language_test_required",
+      "basic_info.description"
+    ],
+    "recovered_fields": 0,
+    "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `meta-llama/llama-4-scout-17b-16e-instruct` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per minute (TPM): Limit 30000, Used 25208, Requested 6136. Please try again in 2.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'compound', 'code': 'rate_limit_exceeded'}}"
+  }
+}

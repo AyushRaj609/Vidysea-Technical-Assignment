@@ -1,0 +1,8 @@
+{
+  "_id": "tribhuvan:extract_20260425_124827",
+  "basic_info": {
+    "name": "Tribhuvan University",
+    "website": "https://tribhuvan-university.edu.np"
+  },
+  "extraction_error": "'NoneType' object has no attribute 'group'"
+}

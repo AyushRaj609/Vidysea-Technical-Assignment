@@ -1,0 +1,9 @@
+{
+  "quality_gate_passed": false,
+  "quality_gate_failures": [
+    "could not convert string to float: 'low'"
+  ],
+  "completeness_score": 0.0,
+  "manual_review_flag": true,
+  "field_coverage": {}
+}

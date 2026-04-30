@@ -1,0 +1,4566 @@
+[
+  {
+    "id": "openai/gpt-5.5-pro",
+    "pricing": {
+      "prompt": "0.00003",
+      "completion": "0.00018",
+      "web_search": "0.01"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.5-pro-20260423/endpoints"
+    },
+    "name": "OpenAI: GPT-5.5 Pro",
+    "canonical_slug": "openai/gpt-5.5-pro-20260423"
+  },
+  {
+    "id": "openai/gpt-5.5",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.00003",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.5-20260423/endpoints"
+    },
+    "name": "OpenAI: GPT-5.5",
+    "canonical_slug": "openai/gpt-5.5-20260423"
+  },
+  {
+    "id": "deepseek/deepseek-v4-pro",
+    "pricing": {
+      "prompt": "0.00000174",
+      "completion": "0.00000348",
+      "input_cache_read": "0.000000145"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v4-pro-20260423/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V4 Pro",
+    "canonical_slug": "deepseek/deepseek-v4-pro-20260423"
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash",
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.00000028",
+      "input_cache_read": "0.000000028"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v4-flash-20260423/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V4 Flash",
+    "canonical_slug": "deepseek/deepseek-v4-flash-20260423"
+  },
+  {
+    "id": "inclusionai/ling-2.6-1t:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/inclusionai/ling-2.6-1t-20260423/endpoints"
+    },
+    "name": "inclusionAI: Ling-2.6-1T (free)",
+    "canonical_slug": "inclusionai/ling-2.6-1t-20260423"
+  },
+  {
+    "id": "tencent/hy3-preview:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/tencent/hy3-preview-20260421/endpoints"
+    },
+    "name": "Tencent: Hy3 preview (free)",
+    "canonical_slug": "tencent/hy3-preview-20260421"
+  },
+  {
+    "id": "xiaomi/mimo-v2.5-pro",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000003",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/xiaomi/mimo-v2.5-pro-20260422/endpoints"
+    },
+    "name": "Xiaomi: MiMo-V2.5-Pro",
+    "canonical_slug": "xiaomi/mimo-v2.5-pro-20260422"
+  },
+  {
+    "id": "xiaomi/mimo-v2.5",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000008"
+    },
+    "links": {
+      "details": "/api/v1/models/xiaomi/mimo-v2.5-20260422/endpoints"
+    },
+    "name": "Xiaomi: MiMo-V2.5",
+    "canonical_slug": "xiaomi/mimo-v2.5-20260422"
+  },
+  {
+    "id": "openai/gpt-5.4-image-2",
+    "pricing": {
+      "prompt": "0.000008",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.4-image-2-20260421/endpoints"
+    },
+    "name": "OpenAI: GPT-5.4 Image 2",
+    "canonical_slug": "openai/gpt-5.4-image-2-20260421"
+  },
+  {
+    "id": "inclusionai/ling-2.6-flash:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/inclusionai/ling-2.6-flash-20260421/endpoints"
+    },
+    "name": "inclusionAI: Ling-2.6-flash (free)",
+    "canonical_slug": "inclusionai/ling-2.6-flash-20260421"
+  },
+  {
+    "id": "~anthropic/claude-opus-latest",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.000025",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625"
+    },
+    "links": {
+      "details": "/api/v1/models/~anthropic/claude-opus-latest/endpoints"
+    },
+    "name": "Anthropic: Claude Opus Latest",
+    "canonical_slug": "~anthropic/claude-opus-latest"
+  },
+  {
+    "id": "openrouter/pareto-code",
+    "pricing": {
+      "prompt": "-1",
+      "completion": "-1"
+    },
+    "links": {
+      "details": "/api/v1/models/openrouter/pareto-code/endpoints"
+    },
+    "name": "Pareto Code Router",
+    "canonical_slug": "openrouter/pareto-code"
+  },
+  {
+    "id": "baidu/qianfan-ocr-fast:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/qianfan-ocr-fast-20260420/endpoints"
+    },
+    "name": "Baidu: Qianfan-OCR-Fast (free)",
+    "canonical_slug": "baidu/qianfan-ocr-fast-20260420"
+  },
+  {
+    "id": "moonshotai/kimi-k2.6",
+    "pricing": {
+      "prompt": "0.0000007448",
+      "completion": "0.000004655",
+      "input_cache_read": "0.0000001463"
+    },
+    "links": {
+      "details": "/api/v1/models/moonshotai/kimi-k2.6-20260420/endpoints"
+    },
+    "name": "MoonshotAI: Kimi K2.6",
+    "canonical_slug": "moonshotai/kimi-k2.6-20260420"
+  },
+  {
+    "id": "anthropic/claude-opus-4.7",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.000025",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.7-opus-20260416/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4.7",
+    "canonical_slug": "anthropic/claude-4.7-opus-20260416"
+  },
+  {
+    "id": "anthropic/claude-opus-4.6-fast",
+    "pricing": {
+      "prompt": "0.00003",
+      "completion": "0.00015",
+      "web_search": "0.01",
+      "input_cache_read": "0.000003",
+      "input_cache_write": "0.0000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.6-opus-fast-20260407/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4.6 (Fast)",
+    "canonical_slug": "anthropic/claude-4.6-opus-fast-20260407"
+  },
+  {
+    "id": "z-ai/glm-5.1",
+    "pricing": {
+      "prompt": "0.00000105",
+      "completion": "0.0000035",
+      "input_cache_read": "0.000000525"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-5.1-20260406/endpoints"
+    },
+    "name": "Z.ai: GLM 5.1",
+    "canonical_slug": "z-ai/glm-5.1-20260406"
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
+    },
+    "name": "Google: Gemma 4 26B A4B  (free)",
+    "canonical_slug": "google/gemma-4-26b-a4b-it-20260403"
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.00000033"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
+    },
+    "name": "Google: Gemma 4 26B A4B ",
+    "canonical_slug": "google/gemma-4-26b-a4b-it-20260403"
+  },
+  {
+    "id": "google/gemma-4-31b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-4-31b-it-20260402/endpoints"
+    },
+    "name": "Google: Gemma 4 31B (free)",
+    "canonical_slug": "google/gemma-4-31b-it-20260402"
+  },
+  {
+    "id": "google/gemma-4-31b-it",
+    "pricing": {
+      "prompt": "0.00000013",
+      "completion": "0.00000038"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-4-31b-it-20260402/endpoints"
+    },
+    "name": "Google: Gemma 4 31B",
+    "canonical_slug": "google/gemma-4-31b-it-20260402"
+  },
+  {
+    "id": "qwen/qwen3.6-plus",
+    "pricing": {
+      "prompt": "0.000000325",
+      "completion": "0.00000195",
+      "input_cache_write": "0.00000040625"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.6-plus-04-02/endpoints"
+    },
+    "name": "Qwen: Qwen3.6 Plus",
+    "canonical_slug": "qwen/qwen3.6-plus-04-02"
+  },
+  {
+    "id": "z-ai/glm-5v-turbo",
+    "pricing": {
+      "prompt": "0.0000012",
+      "completion": "0.000004",
+      "input_cache_read": "0.00000024"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-5v-turbo-20260401/endpoints"
+    },
+    "name": "Z.ai: GLM 5V Turbo",
+    "canonical_slug": "z-ai/glm-5v-turbo-20260401"
+  },
+  {
+    "id": "arcee-ai/trinity-large-thinking",
+    "pricing": {
+      "prompt": "0.00000022",
+      "completion": "0.00000085",
+      "input_cache_read": "0.00000006"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/trinity-large-thinking/endpoints"
+    },
+    "name": "Arcee AI: Trinity Large Thinking",
+    "canonical_slug": "arcee-ai/trinity-large-thinking"
+  },
+  {
+    "id": "x-ai/grok-4.20-multi-agent",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "web_search": "0.005",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-4.20-multi-agent-20260309/endpoints"
+    },
+    "name": "xAI: Grok 4.20 Multi-Agent",
+    "canonical_slug": "x-ai/grok-4.20-multi-agent-20260309"
+  },
+  {
+    "id": "x-ai/grok-4.20",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "web_search": "0.005",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-4.20-20260309/endpoints"
+    },
+    "name": "xAI: Grok 4.20",
+    "canonical_slug": "x-ai/grok-4.20-20260309"
+  },
+  {
+    "id": "google/lyria-3-pro-preview",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/lyria-3-pro-preview-20260330/endpoints"
+    },
+    "name": "Google: Lyria 3 Pro Preview",
+    "canonical_slug": "google/lyria-3-pro-preview-20260330"
+  },
+  {
+    "id": "google/lyria-3-clip-preview",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/lyria-3-clip-preview-20260330/endpoints"
+    },
+    "name": "Google: Lyria 3 Clip Preview",
+    "canonical_slug": "google/lyria-3-clip-preview-20260330"
+  },
+  {
+    "id": "kwaipilot/kat-coder-pro-v2",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.00000006"
+    },
+    "links": {
+      "details": "/api/v1/models/kwaipilot/kat-coder-pro-v2-20260327/endpoints"
+    },
+    "name": "Kwaipilot: KAT-Coder-Pro V2",
+    "canonical_slug": "kwaipilot/kat-coder-pro-v2-20260327"
+  },
+  {
+    "id": "rekaai/reka-edge",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/rekaai/reka-edge-2603/endpoints"
+    },
+    "name": "Reka Edge",
+    "canonical_slug": "rekaai/reka-edge-2603"
+  },
+  {
+    "id": "xiaomi/mimo-v2-omni",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000008"
+    },
+    "links": {
+      "details": "/api/v1/models/xiaomi/mimo-v2-omni-20260318/endpoints"
+    },
+    "name": "Xiaomi: MiMo-V2-Omni",
+    "canonical_slug": "xiaomi/mimo-v2-omni-20260318"
+  },
+  {
+    "id": "xiaomi/mimo-v2-pro",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000003",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/xiaomi/mimo-v2-pro-20260318/endpoints"
+    },
+    "name": "Xiaomi: MiMo-V2-Pro",
+    "canonical_slug": "xiaomi/mimo-v2-pro-20260318"
+  },
+  {
+    "id": "minimax/minimax-m2.7",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000059"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2.7-20260318/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2.7",
+    "canonical_slug": "minimax/minimax-m2.7-20260318"
+  },
+  {
+    "id": "openai/gpt-5.4-nano",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.00000125",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000002"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.4-nano-20260317/endpoints"
+    },
+    "name": "OpenAI: GPT-5.4 Nano",
+    "canonical_slug": "openai/gpt-5.4-nano-20260317"
+  },
+  {
+    "id": "openai/gpt-5.4-mini",
+    "pricing": {
+      "prompt": "0.00000075",
+      "completion": "0.0000045",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000075"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.4-mini-20260317/endpoints"
+    },
+    "name": "OpenAI: GPT-5.4 Mini",
+    "canonical_slug": "openai/gpt-5.4-mini-20260317"
+  },
+  {
+    "id": "mistralai/mistral-small-2603",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-small-2603/endpoints"
+    },
+    "name": "Mistral: Mistral Small 4",
+    "canonical_slug": "mistralai/mistral-small-2603"
+  },
+  {
+    "id": "z-ai/glm-5-turbo",
+    "pricing": {
+      "prompt": "0.0000012",
+      "completion": "0.000004",
+      "input_cache_read": "0.00000024"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-5-turbo-20260315/endpoints"
+    },
+    "name": "Z.ai: GLM 5 Turbo",
+    "canonical_slug": "z-ai/glm-5-turbo-20260315"
+  },
+  {
+    "id": "nvidia/nemotron-3-super-120b-a12b:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-3-super-120b-a12b-20230311/endpoints"
+    },
+    "name": "NVIDIA: Nemotron 3 Super (free)",
+    "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311"
+  },
+  {
+    "id": "nvidia/nemotron-3-super-120b-a12b",
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.00000045"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-3-super-120b-a12b-20230311/endpoints"
+    },
+    "name": "NVIDIA: Nemotron 3 Super",
+    "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311"
+  },
+  {
+    "id": "bytedance-seed/seed-2.0-lite",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/bytedance-seed/seed-2.0-lite-20260309/endpoints"
+    },
+    "name": "ByteDance Seed: Seed-2.0-Lite",
+    "canonical_slug": "bytedance-seed/seed-2.0-lite-20260309"
+  },
+  {
+    "id": "qwen/qwen3.5-9b",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-9b-20260310/endpoints"
+    },
+    "name": "Qwen: Qwen3.5-9B",
+    "canonical_slug": "qwen/qwen3.5-9b-20260310"
+  },
+  {
+    "id": "openai/gpt-5.4-pro",
+    "pricing": {
+      "prompt": "0.00003",
+      "completion": "0.00018",
+      "web_search": "0.01"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.4-pro-20260305/endpoints"
+    },
+    "name": "OpenAI: GPT-5.4 Pro",
+    "canonical_slug": "openai/gpt-5.4-pro-20260305"
+  },
+  {
+    "id": "openai/gpt-5.4",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000025"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.4-20260305/endpoints"
+    },
+    "name": "OpenAI: GPT-5.4",
+    "canonical_slug": "openai/gpt-5.4-20260305"
+  },
+  {
+    "id": "inception/mercury-2",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.00000075",
+      "input_cache_read": "0.000000025"
+    },
+    "links": {
+      "details": "/api/v1/models/inception/mercury-2-20260304/endpoints"
+    },
+    "name": "Inception: Mercury 2",
+    "canonical_slug": "inception/mercury-2-20260304"
+  },
+  {
+    "id": "openai/gpt-5.3-chat",
+    "pricing": {
+      "prompt": "0.00000175",
+      "completion": "0.000014",
+      "web_search": "0.1",
+      "input_cache_read": "0.000000175"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.3-chat-20260303/endpoints"
+    },
+    "name": "OpenAI: GPT-5.3 Chat",
+    "canonical_slug": "openai/gpt-5.3-chat-20260303"
+  },
+  {
+    "id": "google/gemini-3.1-flash-lite-preview",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.0000015",
+      "image": "0.00000025",
+      "audio": "0.0000005",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000015",
+      "input_cache_read": "0.000000025",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3.1-flash-lite-preview-20260303/endpoints"
+    },
+    "name": "Google: Gemini 3.1 Flash Lite Preview",
+    "canonical_slug": "google/gemini-3.1-flash-lite-preview-20260303"
+  },
+  {
+    "id": "bytedance-seed/seed-2.0-mini",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004"
+    },
+    "links": {
+      "details": "/api/v1/models/bytedance-seed/seed-2.0-mini-20260224/endpoints"
+    },
+    "name": "ByteDance Seed: Seed-2.0-Mini",
+    "canonical_slug": "bytedance-seed/seed-2.0-mini-20260224"
+  },
+  {
+    "id": "google/gemini-3.1-flash-image-preview",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.000003",
+      "web_search": "0.014"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3.1-flash-image-preview-20260226/endpoints"
+    },
+    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+    "canonical_slug": "google/gemini-3.1-flash-image-preview-20260226"
+  },
+  {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "pricing": {
+      "prompt": "0.0000001625",
+      "completion": "0.0000013"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-35b-a3b-20260224/endpoints"
+    },
+    "name": "Qwen: Qwen3.5-35B-A3B",
+    "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224"
+  },
+  {
+    "id": "qwen/qwen3.5-27b",
+    "pricing": {
+      "prompt": "0.000000195",
+      "completion": "0.00000156"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-27b-20260224/endpoints"
+    },
+    "name": "Qwen: Qwen3.5-27B",
+    "canonical_slug": "qwen/qwen3.5-27b-20260224"
+  },
+  {
+    "id": "qwen/qwen3.5-122b-a10b",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000208"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-122b-a10b-20260224/endpoints"
+    },
+    "name": "Qwen: Qwen3.5-122B-A10B",
+    "canonical_slug": "qwen/qwen3.5-122b-a10b-20260224"
+  },
+  {
+    "id": "qwen/qwen3.5-flash-02-23",
+    "pricing": {
+      "prompt": "0.000000065",
+      "completion": "0.00000026",
+      "input_cache_write": "0.00000008125"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-flash-20260224/endpoints"
+    },
+    "name": "Qwen: Qwen3.5-Flash",
+    "canonical_slug": "qwen/qwen3.5-flash-20260224"
+  },
+  {
+    "id": "liquid/lfm-2-24b-a2b",
+    "pricing": {
+      "prompt": "0.00000003",
+      "completion": "0.00000012"
+    },
+    "links": {
+      "details": "/api/v1/models/liquid/lfm-2-24b-a2b-20260224/endpoints"
+    },
+    "name": "LiquidAI: LFM2-24B-A2B",
+    "canonical_slug": "liquid/lfm-2-24b-a2b-20260224"
+  },
+  {
+    "id": "google/gemini-3.1-pro-preview-customtools",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000012",
+      "image": "0.000002",
+      "audio": "0.000002",
+      "web_search": "0.014",
+      "internal_reasoning": "0.000012",
+      "input_cache_read": "0.0000002",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3.1-pro-preview-customtools-20260219/endpoints"
+    },
+    "name": "Google: Gemini 3.1 Pro Preview Custom Tools",
+    "canonical_slug": "google/gemini-3.1-pro-preview-customtools-20260219"
+  },
+  {
+    "id": "openai/gpt-5.3-codex",
+    "pricing": {
+      "prompt": "0.00000175",
+      "completion": "0.000014",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000175"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.3-codex-20260224/endpoints"
+    },
+    "name": "OpenAI: GPT-5.3-Codex",
+    "canonical_slug": "openai/gpt-5.3-codex-20260224"
+  },
+  {
+    "id": "aion-labs/aion-2.0",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000016",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/aion-labs/aion-2.0-20260223/endpoints"
+    },
+    "name": "AionLabs: Aion-2.0",
+    "canonical_slug": "aion-labs/aion-2.0-20260223"
+  },
+  {
+    "id": "google/gemini-3.1-pro-preview",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000012",
+      "image": "0.000002",
+      "audio": "0.000002",
+      "web_search": "0.014",
+      "internal_reasoning": "0.000012",
+      "input_cache_read": "0.0000002",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3.1-pro-preview-20260219/endpoints"
+    },
+    "name": "Google: Gemini 3.1 Pro Preview",
+    "canonical_slug": "google/gemini-3.1-pro-preview-20260219"
+  },
+  {
+    "id": "anthropic/claude-sonnet-4.6",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000003",
+      "input_cache_write": "0.00000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.6-sonnet-20260217/endpoints"
+    },
+    "name": "Anthropic: Claude Sonnet 4.6",
+    "canonical_slug": "anthropic/claude-4.6-sonnet-20260217"
+  },
+  {
+    "id": "qwen/qwen3.5-plus-02-15",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000156",
+      "input_cache_write": "0.000000325"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-plus-20260216/endpoints"
+    },
+    "name": "Qwen: Qwen3.5 Plus 2026-02-15",
+    "canonical_slug": "qwen/qwen3.5-plus-20260216"
+  },
+  {
+    "id": "qwen/qwen3.5-397b-a17b",
+    "pricing": {
+      "prompt": "0.00000039",
+      "completion": "0.00000234",
+      "input_cache_read": "0.000000195"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3.5-397b-a17b-20260216/endpoints"
+    },
+    "name": "Qwen: Qwen3.5 397B A17B",
+    "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216"
+  },
+  {
+    "id": "minimax/minimax-m2.5:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2.5-20260211/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2.5 (free)",
+    "canonical_slug": "minimax/minimax-m2.5-20260211"
+  },
+  {
+    "id": "minimax/minimax-m2.5",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000115",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2.5-20260211/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2.5",
+    "canonical_slug": "minimax/minimax-m2.5-20260211"
+  },
+  {
+    "id": "z-ai/glm-5",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.00000208",
+      "input_cache_read": "0.00000012"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-5-20260211/endpoints"
+    },
+    "name": "Z.ai: GLM 5",
+    "canonical_slug": "z-ai/glm-5-20260211"
+  },
+  {
+    "id": "qwen/qwen3-max-thinking",
+    "pricing": {
+      "prompt": "0.00000078",
+      "completion": "0.0000039"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-max-thinking-20260123/endpoints"
+    },
+    "name": "Qwen: Qwen3 Max Thinking",
+    "canonical_slug": "qwen/qwen3-max-thinking-20260123"
+  },
+  {
+    "id": "anthropic/claude-opus-4.6",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.000025",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.6-opus-20260205/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4.6",
+    "canonical_slug": "anthropic/claude-4.6-opus-20260205"
+  },
+  {
+    "id": "qwen/qwen3-coder-next",
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.0000008",
+      "input_cache_read": "0.00000009"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-next-2025-02-03/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder Next",
+    "canonical_slug": "qwen/qwen3-coder-next-2025-02-03"
+  },
+  {
+    "id": "openrouter/free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/openrouter/free/endpoints"
+    },
+    "name": "Free Models Router",
+    "canonical_slug": "openrouter/free"
+  },
+  {
+    "id": "stepfun/step-3.5-flash",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/stepfun/step-3.5-flash/endpoints"
+    },
+    "name": "StepFun: Step 3.5 Flash",
+    "canonical_slug": "stepfun/step-3.5-flash"
+  },
+  {
+    "id": "arcee-ai/trinity-large-preview",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000045"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/trinity-large-preview/endpoints"
+    },
+    "name": "Arcee AI: Trinity Large Preview",
+    "canonical_slug": "arcee-ai/trinity-large-preview"
+  },
+  {
+    "id": "moonshotai/kimi-k2.5",
+    "pricing": {
+      "prompt": "0.00000044",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000022"
+    },
+    "links": {
+      "details": "/api/v1/models/moonshotai/kimi-k2.5-0127/endpoints"
+    },
+    "name": "MoonshotAI: Kimi K2.5",
+    "canonical_slug": "moonshotai/kimi-k2.5-0127"
+  },
+  {
+    "id": "upstage/solar-pro-3",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015"
+    },
+    "links": {
+      "details": "/api/v1/models/upstage/solar-pro-3/endpoints"
+    },
+    "name": "Upstage: Solar Pro 3",
+    "canonical_slug": "upstage/solar-pro-3"
+  },
+  {
+    "id": "minimax/minimax-m2-her",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2-her-20260123/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2-her",
+    "canonical_slug": "minimax/minimax-m2-her-20260123"
+  },
+  {
+    "id": "writer/palmyra-x5",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.000006"
+    },
+    "links": {
+      "details": "/api/v1/models/writer/palmyra-x5-20250428/endpoints"
+    },
+    "name": "Writer: Palmyra X5",
+    "canonical_slug": "writer/palmyra-x5-20250428"
+  },
+  {
+    "id": "liquid/lfm-2.5-1.2b-thinking:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/liquid/lfm-2.5-1.2b-thinking-20260120/endpoints"
+    },
+    "name": "LiquidAI: LFM2.5-1.2B-Thinking (free)",
+    "canonical_slug": "liquid/lfm-2.5-1.2b-thinking-20260120"
+  },
+  {
+    "id": "liquid/lfm-2.5-1.2b-instruct:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/liquid/lfm-2.5-1.2b-instruct-20260120/endpoints"
+    },
+    "name": "LiquidAI: LFM2.5-1.2B-Instruct (free)",
+    "canonical_slug": "liquid/lfm-2.5-1.2b-instruct-20260120"
+  },
+  {
+    "id": "openai/gpt-audio",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001",
+      "audio": "0.000032"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-audio/endpoints"
+    },
+    "name": "OpenAI: GPT Audio",
+    "canonical_slug": "openai/gpt-audio"
+  },
+  {
+    "id": "openai/gpt-audio-mini",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.0000024",
+      "audio": "0.0000006"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-audio-mini/endpoints"
+    },
+    "name": "OpenAI: GPT Audio Mini",
+    "canonical_slug": "openai/gpt-audio-mini"
+  },
+  {
+    "id": "z-ai/glm-4.7-flash",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.0000004",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.7-flash-20260119/endpoints"
+    },
+    "name": "Z.ai: GLM 4.7 Flash",
+    "canonical_slug": "z-ai/glm-4.7-flash-20260119"
+  },
+  {
+    "id": "openai/gpt-5.2-codex",
+    "pricing": {
+      "prompt": "0.00000175",
+      "completion": "0.000014",
+      "input_cache_read": "0.000000175"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.2-codex-20260114/endpoints"
+    },
+    "name": "OpenAI: GPT-5.2-Codex",
+    "canonical_slug": "openai/gpt-5.2-codex-20260114"
+  },
+  {
+    "id": "allenai/olmo-3.1-32b-instruct",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000006"
+    },
+    "links": {
+      "details": "/api/v1/models/allenai/olmo-3.1-32b-instruct-20251215/endpoints"
+    },
+    "name": "AllenAI: Olmo 3.1 32B Instruct",
+    "canonical_slug": "allenai/olmo-3.1-32b-instruct-20251215"
+  },
+  {
+    "id": "bytedance-seed/seed-1.6-flash",
+    "pricing": {
+      "prompt": "0.000000075",
+      "completion": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/bytedance-seed/seed-1.6-flash-20250625/endpoints"
+    },
+    "name": "ByteDance Seed: Seed 1.6 Flash",
+    "canonical_slug": "bytedance-seed/seed-1.6-flash-20250625"
+  },
+  {
+    "id": "bytedance-seed/seed-1.6",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/bytedance-seed/seed-1.6-20250625/endpoints"
+    },
+    "name": "ByteDance Seed: Seed 1.6",
+    "canonical_slug": "bytedance-seed/seed-1.6-20250625"
+  },
+  {
+    "id": "minimax/minimax-m2.1",
+    "pricing": {
+      "prompt": "0.00000029",
+      "completion": "0.00000095",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2.1/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2.1",
+    "canonical_slug": "minimax/minimax-m2.1"
+  },
+  {
+    "id": "z-ai/glm-4.7",
+    "pricing": {
+      "prompt": "0.00000038",
+      "completion": "0.00000174"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.7-20251222/endpoints"
+    },
+    "name": "Z.ai: GLM 4.7",
+    "canonical_slug": "z-ai/glm-4.7-20251222"
+  },
+  {
+    "id": "google/gemini-3-flash-preview",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.000003",
+      "image": "0.0000005",
+      "audio": "0.000001",
+      "web_search": "0.014",
+      "internal_reasoning": "0.000003",
+      "input_cache_read": "0.00000005",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3-flash-preview-20251217/endpoints"
+    },
+    "name": "Google: Gemini 3 Flash Preview",
+    "canonical_slug": "google/gemini-3-flash-preview-20251217"
+  },
+  {
+    "id": "mistralai/mistral-small-creative",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000003",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-small-creative-20251216/endpoints"
+    },
+    "name": "Mistral: Mistral Small Creative",
+    "canonical_slug": "mistralai/mistral-small-creative-20251216"
+  },
+  {
+    "id": "xiaomi/mimo-v2-flash",
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.00000029",
+      "input_cache_read": "0.000000045"
+    },
+    "links": {
+      "details": "/api/v1/models/xiaomi/mimo-v2-flash-20251210/endpoints"
+    },
+    "name": "Xiaomi: MiMo-V2-Flash",
+    "canonical_slug": "xiaomi/mimo-v2-flash-20251210"
+  },
+  {
+    "id": "nvidia/nemotron-3-nano-30b-a3b:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints"
+    },
+    "name": "NVIDIA: Nemotron 3 Nano 30B A3B (free)",
+    "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  {
+    "id": "nvidia/nemotron-3-nano-30b-a3b",
+    "pricing": {
+      "prompt": "0.00000005",
+      "completion": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints"
+    },
+    "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
+    "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b"
+  },
+  {
+    "id": "openai/gpt-5.2-chat",
+    "pricing": {
+      "prompt": "0.00000175",
+      "completion": "0.000014",
+      "input_cache_read": "0.000000175"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.2-chat-20251211/endpoints"
+    },
+    "name": "OpenAI: GPT-5.2 Chat",
+    "canonical_slug": "openai/gpt-5.2-chat-20251211"
+  },
+  {
+    "id": "openai/gpt-5.2-pro",
+    "pricing": {
+      "prompt": "0.000021",
+      "completion": "0.000168",
+      "web_search": "0.01"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.2-pro-20251211/endpoints"
+    },
+    "name": "OpenAI: GPT-5.2 Pro",
+    "canonical_slug": "openai/gpt-5.2-pro-20251211"
+  },
+  {
+    "id": "openai/gpt-5.2",
+    "pricing": {
+      "prompt": "0.00000175",
+      "completion": "0.000014",
+      "input_cache_read": "0.000000175"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.2-20251211/endpoints"
+    },
+    "name": "OpenAI: GPT-5.2",
+    "canonical_slug": "openai/gpt-5.2-20251211"
+  },
+  {
+    "id": "mistralai/devstral-2512",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/devstral-2512/endpoints"
+    },
+    "name": "Mistral: Devstral 2 2512",
+    "canonical_slug": "mistralai/devstral-2512"
+  },
+  {
+    "id": "relace/relace-search",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000003"
+    },
+    "links": {
+      "details": "/api/v1/models/relace/relace-search-20251208/endpoints"
+    },
+    "name": "Relace: Relace Search",
+    "canonical_slug": "relace/relace-search-20251208"
+  },
+  {
+    "id": "z-ai/glm-4.6v",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000009",
+      "input_cache_read": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.6-20251208/endpoints"
+    },
+    "name": "Z.ai: GLM 4.6V",
+    "canonical_slug": "z-ai/glm-4.6-20251208"
+  },
+  {
+    "id": "nex-agi/deepseek-v3.1-nex-n1",
+    "pricing": {
+      "prompt": "0.000000135",
+      "completion": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/nex-agi/deepseek-v3.1-nex-n1/endpoints"
+    },
+    "name": "Nex AGI: DeepSeek V3.1 Nex N1",
+    "canonical_slug": "nex-agi/deepseek-v3.1-nex-n1"
+  },
+  {
+    "id": "essentialai/rnj-1-instruct",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/essentialai/rnj-1-instruct/endpoints"
+    },
+    "name": "EssentialAI: Rnj 1 Instruct",
+    "canonical_slug": "essentialai/rnj-1-instruct"
+  },
+  {
+    "id": "openrouter/bodybuilder",
+    "pricing": {
+      "prompt": "-1",
+      "completion": "-1"
+    },
+    "links": {
+      "details": "/api/v1/models/openrouter/bodybuilder/endpoints"
+    },
+    "name": "Body Builder (beta)",
+    "canonical_slug": "openrouter/bodybuilder"
+  },
+  {
+    "id": "openai/gpt-5.1-codex-max",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.1-codex-max-20251204/endpoints"
+    },
+    "name": "OpenAI: GPT-5.1-Codex-Max",
+    "canonical_slug": "openai/gpt-5.1-codex-max-20251204"
+  },
+  {
+    "id": "amazon/nova-2-lite-v1",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000025"
+    },
+    "links": {
+      "details": "/api/v1/models/amazon/nova-2-lite-v1/endpoints"
+    },
+    "name": "Amazon: Nova 2 Lite",
+    "canonical_slug": "amazon/nova-2-lite-v1"
+  },
+  {
+    "id": "mistralai/ministral-14b-2512",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000002",
+      "input_cache_read": "0.00000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/ministral-14b-2512/endpoints"
+    },
+    "name": "Mistral: Ministral 3 14B 2512",
+    "canonical_slug": "mistralai/ministral-14b-2512"
+  },
+  {
+    "id": "mistralai/ministral-8b-2512",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000015",
+      "input_cache_read": "0.000000015"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/ministral-8b-2512/endpoints"
+    },
+    "name": "Mistral: Ministral 3 8B 2512",
+    "canonical_slug": "mistralai/ministral-8b-2512"
+  },
+  {
+    "id": "mistralai/ministral-3b-2512",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000001",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/ministral-3b-2512/endpoints"
+    },
+    "name": "Mistral: Ministral 3 3B 2512",
+    "canonical_slug": "mistralai/ministral-3b-2512"
+  },
+  {
+    "id": "mistralai/mistral-large-2512",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.0000015",
+      "input_cache_read": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-large-2512/endpoints"
+    },
+    "name": "Mistral: Mistral Large 3 2512",
+    "canonical_slug": "mistralai/mistral-large-2512"
+  },
+  {
+    "id": "arcee-ai/trinity-mini",
+    "pricing": {
+      "prompt": "0.000000045",
+      "completion": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/trinity-mini-20251201/endpoints"
+    },
+    "name": "Arcee AI: Trinity Mini",
+    "canonical_slug": "arcee-ai/trinity-mini-20251201"
+  },
+  {
+    "id": "deepseek/deepseek-v3.2-speciale",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.0000012",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v3.2-speciale-20251201/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3.2 Speciale",
+    "canonical_slug": "deepseek/deepseek-v3.2-speciale-20251201"
+  },
+  {
+    "id": "deepseek/deepseek-v3.2",
+    "pricing": {
+      "prompt": "0.000000252",
+      "completion": "0.000000378",
+      "input_cache_read": "0.0000000252"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v3.2-20251201/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3.2",
+    "canonical_slug": "deepseek/deepseek-v3.2-20251201"
+  },
+  {
+    "id": "prime-intellect/intellect-3",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000011"
+    },
+    "links": {
+      "details": "/api/v1/models/prime-intellect/intellect-3-20251126/endpoints"
+    },
+    "name": "Prime Intellect: INTELLECT-3",
+    "canonical_slug": "prime-intellect/intellect-3-20251126"
+  },
+  {
+    "id": "anthropic/claude-opus-4.5",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.000025",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.5-opus-20251124/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4.5",
+    "canonical_slug": "anthropic/claude-4.5-opus-20251124"
+  },
+  {
+    "id": "allenai/olmo-3-32b-think",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/allenai/olmo-3-32b-think-20251121/endpoints"
+    },
+    "name": "AllenAI: Olmo 3 32B Think",
+    "canonical_slug": "allenai/olmo-3-32b-think-20251121"
+  },
+  {
+    "id": "google/gemini-3-pro-image-preview",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000012",
+      "image": "0.000002",
+      "audio": "0.000002",
+      "web_search": "0.014",
+      "internal_reasoning": "0.000012",
+      "input_cache_read": "0.0000002",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-3-pro-image-preview-20251120/endpoints"
+    },
+    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+    "canonical_slug": "google/gemini-3-pro-image-preview-20251120"
+  },
+  {
+    "id": "x-ai/grok-4.1-fast",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000005",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-4.1-fast/endpoints"
+    },
+    "name": "xAI: Grok 4.1 Fast",
+    "canonical_slug": "x-ai/grok-4.1-fast"
+  },
+  {
+    "id": "deepcogito/cogito-v2.1-671b",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/deepcogito/cogito-v2.1-671b-20251118/endpoints"
+    },
+    "name": "Deep Cogito: Cogito v2.1 671B",
+    "canonical_slug": "deepcogito/cogito-v2.1-671b-20251118"
+  },
+  {
+    "id": "openai/gpt-5.1",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "input_cache_read": "0.00000013"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.1-20251113/endpoints"
+    },
+    "name": "OpenAI: GPT-5.1",
+    "canonical_slug": "openai/gpt-5.1-20251113"
+  },
+  {
+    "id": "openai/gpt-5.1-chat",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.1-chat-20251113/endpoints"
+    },
+    "name": "OpenAI: GPT-5.1 Chat",
+    "canonical_slug": "openai/gpt-5.1-chat-20251113"
+  },
+  {
+    "id": "openai/gpt-5.1-codex",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.1-codex-20251113/endpoints"
+    },
+    "name": "OpenAI: GPT-5.1-Codex",
+    "canonical_slug": "openai/gpt-5.1-codex-20251113"
+  },
+  {
+    "id": "openai/gpt-5.1-codex-mini",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5.1-codex-mini-20251113/endpoints"
+    },
+    "name": "OpenAI: GPT-5.1-Codex-Mini",
+    "canonical_slug": "openai/gpt-5.1-codex-mini-20251113"
+  },
+  {
+    "id": "moonshotai/kimi-k2-thinking",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/moonshotai/kimi-k2-thinking-20251106/endpoints"
+    },
+    "name": "MoonshotAI: Kimi K2 Thinking",
+    "canonical_slug": "moonshotai/kimi-k2-thinking-20251106"
+  },
+  {
+    "id": "amazon/nova-premier-v1",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.0000125",
+      "input_cache_read": "0.000000625"
+    },
+    "links": {
+      "details": "/api/v1/models/amazon/nova-premier-v1/endpoints"
+    },
+    "name": "Amazon: Nova Premier 1.0",
+    "canonical_slug": "amazon/nova-premier-v1"
+  },
+  {
+    "id": "perplexity/sonar-pro-search",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.018"
+    },
+    "links": {
+      "details": "/api/v1/models/perplexity/sonar-pro-search/endpoints"
+    },
+    "name": "Perplexity: Sonar Pro Search",
+    "canonical_slug": "perplexity/sonar-pro-search"
+  },
+  {
+    "id": "mistralai/voxtral-small-24b-2507",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000003",
+      "audio": "0.0001",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/voxtral-small-24b-2507/endpoints"
+    },
+    "name": "Mistral: Voxtral Small 24B 2507",
+    "canonical_slug": "mistralai/voxtral-small-24b-2507"
+  },
+  {
+    "id": "openai/gpt-oss-safeguard-20b",
+    "pricing": {
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.000000037"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-oss-safeguard-20b/endpoints"
+    },
+    "name": "OpenAI: gpt-oss-safeguard-20b",
+    "canonical_slug": "openai/gpt-oss-safeguard-20b"
+  },
+  {
+    "id": "nvidia/nemotron-nano-12b-v2-vl:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-nano-12b-v2-vl/endpoints"
+    },
+    "name": "NVIDIA: Nemotron Nano 12B 2 VL (free)",
+    "canonical_slug": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  {
+    "id": "nvidia/nemotron-nano-12b-v2-vl",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000006"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-nano-12b-v2-vl/endpoints"
+    },
+    "name": "NVIDIA: Nemotron Nano 12B 2 VL",
+    "canonical_slug": "nvidia/nemotron-nano-12b-v2-vl"
+  },
+  {
+    "id": "minimax/minimax-m2",
+    "pricing": {
+      "prompt": "0.000000255",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m2/endpoints"
+    },
+    "name": "MiniMax: MiniMax M2",
+    "canonical_slug": "minimax/minimax-m2"
+  },
+  {
+    "id": "qwen/qwen3-vl-32b-instruct",
+    "pricing": {
+      "prompt": "0.000000104",
+      "completion": "0.000000416"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-32b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 32B Instruct",
+    "canonical_slug": "qwen/qwen3-vl-32b-instruct"
+  },
+  {
+    "id": "ibm-granite/granite-4.0-h-micro",
+    "pricing": {
+      "prompt": "0.000000017",
+      "completion": "0.00000011"
+    },
+    "links": {
+      "details": "/api/v1/models/ibm-granite/granite-4.0-h-micro/endpoints"
+    },
+    "name": "IBM: Granite 4.0 Micro",
+    "canonical_slug": "ibm-granite/granite-4.0-h-micro"
+  },
+  {
+    "id": "openai/gpt-5-image-mini",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.000002",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000025"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-image-mini/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Image Mini",
+    "canonical_slug": "openai/gpt-5-image-mini"
+  },
+  {
+    "id": "anthropic/claude-haiku-4.5",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000005",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000001",
+      "input_cache_write": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.5-haiku-20251001/endpoints"
+    },
+    "name": "Anthropic: Claude Haiku 4.5",
+    "canonical_slug": "anthropic/claude-4.5-haiku-20251001"
+  },
+  {
+    "id": "qwen/qwen3-vl-8b-thinking",
+    "pricing": {
+      "prompt": "0.000000117",
+      "completion": "0.000001365"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-8b-thinking/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 8B Thinking",
+    "canonical_slug": "qwen/qwen3-vl-8b-thinking"
+  },
+  {
+    "id": "qwen/qwen3-vl-8b-instruct",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-8b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 8B Instruct",
+    "canonical_slug": "qwen/qwen3-vl-8b-instruct"
+  },
+  {
+    "id": "openai/gpt-5-image",
+    "pricing": {
+      "prompt": "0.00001",
+      "completion": "0.00001",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-image/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Image",
+    "canonical_slug": "openai/gpt-5-image"
+  },
+  {
+    "id": "openai/o3-deep-research",
+    "pricing": {
+      "prompt": "0.00001",
+      "completion": "0.00004",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000025"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o3-deep-research-2025-06-26/endpoints"
+    },
+    "name": "OpenAI: o3 Deep Research",
+    "canonical_slug": "openai/o3-deep-research-2025-06-26"
+  },
+  {
+    "id": "openai/o4-mini-deep-research",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o4-mini-deep-research-2025-06-26/endpoints"
+    },
+    "name": "OpenAI: o4 Mini Deep Research",
+    "canonical_slug": "openai/o4-mini-deep-research-2025-06-26"
+  },
+  {
+    "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/llama-3.3-nemotron-super-49b-v1.5/endpoints"
+    },
+    "name": "NVIDIA: Llama 3.3 Nemotron Super 49B V1.5",
+    "canonical_slug": "nvidia/llama-3.3-nemotron-super-49b-v1.5"
+  },
+  {
+    "id": "baidu/ernie-4.5-21b-a3b-thinking",
+    "pricing": {
+      "prompt": "0.00000007",
+      "completion": "0.00000028"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/ernie-4.5-21b-a3b-thinking/endpoints"
+    },
+    "name": "Baidu: ERNIE 4.5 21B A3B Thinking",
+    "canonical_slug": "baidu/ernie-4.5-21b-a3b-thinking"
+  },
+  {
+    "id": "google/gemini-2.5-flash-image",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000025",
+      "image": "0.0000003",
+      "audio": "0.000001",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000025",
+      "input_cache_read": "0.00000003",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-flash-image/endpoints"
+    },
+    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
+    "canonical_slug": "google/gemini-2.5-flash-image"
+  },
+  {
+    "id": "qwen/qwen3-vl-30b-a3b-thinking",
+    "pricing": {
+      "prompt": "0.00000013",
+      "completion": "0.00000156"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-30b-a3b-thinking/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 30B A3B Thinking",
+    "canonical_slug": "qwen/qwen3-vl-30b-a3b-thinking"
+  },
+  {
+    "id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "pricing": {
+      "prompt": "0.00000013",
+      "completion": "0.00000052"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-30b-a3b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+    "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct"
+  },
+  {
+    "id": "openai/gpt-5-pro",
+    "pricing": {
+      "prompt": "0.000015",
+      "completion": "0.00012",
+      "web_search": "0.01"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-pro-2025-10-06/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Pro",
+    "canonical_slug": "openai/gpt-5-pro-2025-10-06"
+  },
+  {
+    "id": "z-ai/glm-4.6",
+    "pricing": {
+      "prompt": "0.00000039",
+      "completion": "0.0000019"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.6/endpoints"
+    },
+    "name": "Z.ai: GLM 4.6",
+    "canonical_slug": "z-ai/glm-4.6"
+  },
+  {
+    "id": "anthropic/claude-sonnet-4.5",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000003",
+      "input_cache_write": "0.00000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.5-sonnet-20250929/endpoints"
+    },
+    "name": "Anthropic: Claude Sonnet 4.5",
+    "canonical_slug": "anthropic/claude-4.5-sonnet-20250929"
+  },
+  {
+    "id": "deepseek/deepseek-v3.2-exp",
+    "pricing": {
+      "prompt": "0.00000027",
+      "completion": "0.00000041"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v3.2-exp/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3.2 Exp",
+    "canonical_slug": "deepseek/deepseek-v3.2-exp"
+  },
+  {
+    "id": "thedrummer/cydonia-24b-v4.1",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000005",
+      "input_cache_read": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/thedrummer/cydonia-24b-v4.1/endpoints"
+    },
+    "name": "TheDrummer: Cydonia 24B V4.1",
+    "canonical_slug": "thedrummer/cydonia-24b-v4.1"
+  },
+  {
+    "id": "relace/relace-apply-3",
+    "pricing": {
+      "prompt": "0.00000085",
+      "completion": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/relace/relace-apply-3/endpoints"
+    },
+    "name": "Relace: Relace Apply 3",
+    "canonical_slug": "relace/relace-apply-3"
+  },
+  {
+    "id": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "image": "0.0000001",
+      "audio": "0.0000003",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000004",
+      "input_cache_read": "0.00000001",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-flash-lite-preview-09-2025/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Flash Lite Preview 09-2025",
+    "canonical_slug": "google/gemini-2.5-flash-lite-preview-09-2025"
+  },
+  {
+    "id": "qwen/qwen3-vl-235b-a22b-thinking",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.0000026"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-235b-a22b-thinking/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 235B A22B Thinking",
+    "canonical_slug": "qwen/qwen3-vl-235b-a22b-thinking"
+  },
+  {
+    "id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.00000088",
+      "input_cache_read": "0.00000011"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-vl-235b-a22b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+    "canonical_slug": "qwen/qwen3-vl-235b-a22b-instruct"
+  },
+  {
+    "id": "qwen/qwen3-max",
+    "pricing": {
+      "prompt": "0.00000078",
+      "completion": "0.0000039",
+      "input_cache_read": "0.000000156",
+      "input_cache_write": "0.000000975"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-max/endpoints"
+    },
+    "name": "Qwen: Qwen3 Max",
+    "canonical_slug": "qwen/qwen3-max"
+  },
+  {
+    "id": "qwen/qwen3-coder-plus",
+    "pricing": {
+      "prompt": "0.00000065",
+      "completion": "0.00000325",
+      "input_cache_read": "0.00000013",
+      "input_cache_write": "0.0000008125"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-plus/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder Plus",
+    "canonical_slug": "qwen/qwen3-coder-plus"
+  },
+  {
+    "id": "openai/gpt-5-codex",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-codex/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Codex",
+    "canonical_slug": "openai/gpt-5-codex"
+  },
+  {
+    "id": "deepseek/deepseek-v3.1-terminus",
+    "pricing": {
+      "prompt": "0.00000021",
+      "completion": "0.00000079",
+      "input_cache_read": "0.00000013"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-v3.1-terminus/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3.1 Terminus",
+    "canonical_slug": "deepseek/deepseek-v3.1-terminus"
+  },
+  {
+    "id": "x-ai/grok-4-fast",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000005",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-4-fast/endpoints"
+    },
+    "name": "xAI: Grok 4 Fast",
+    "canonical_slug": "x-ai/grok-4-fast"
+  },
+  {
+    "id": "alibaba/tongyi-deepresearch-30b-a3b",
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.00000045",
+      "input_cache_read": "0.00000009"
+    },
+    "links": {
+      "details": "/api/v1/models/alibaba/tongyi-deepresearch-30b-a3b/endpoints"
+    },
+    "name": "Tongyi DeepResearch 30B A3B",
+    "canonical_slug": "alibaba/tongyi-deepresearch-30b-a3b"
+  },
+  {
+    "id": "qwen/qwen3-coder-flash",
+    "pricing": {
+      "prompt": "0.000000195",
+      "completion": "0.000000975",
+      "input_cache_read": "0.000000039",
+      "input_cache_write": "0.00000024375"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-flash/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder Flash",
+    "canonical_slug": "qwen/qwen3-coder-flash"
+  },
+  {
+    "id": "qwen/qwen3-next-80b-a3b-thinking",
+    "pricing": {
+      "prompt": "0.0000000975",
+      "completion": "0.00000078"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-next-80b-a3b-thinking-2509/endpoints"
+    },
+    "name": "Qwen: Qwen3 Next 80B A3B Thinking",
+    "canonical_slug": "qwen/qwen3-next-80b-a3b-thinking-2509"
+  },
+  {
+    "id": "qwen/qwen3-next-80b-a3b-instruct:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-next-80b-a3b-instruct-2509/endpoints"
+    },
+    "name": "Qwen: Qwen3 Next 80B A3B Instruct (free)",
+    "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509"
+  },
+  {
+    "id": "qwen/qwen3-next-80b-a3b-instruct",
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.0000011"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-next-80b-a3b-instruct-2509/endpoints"
+    },
+    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+    "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509"
+  },
+  {
+    "id": "qwen/qwen-plus-2025-07-28:thinking",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000078",
+      "input_cache_write": "0.000000325"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-plus-2025-07-28/endpoints"
+    },
+    "name": "Qwen: Qwen Plus 0728 (thinking)",
+    "canonical_slug": "qwen/qwen-plus-2025-07-28"
+  },
+  {
+    "id": "qwen/qwen-plus-2025-07-28",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000078",
+      "input_cache_write": "0.000000325"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-plus-2025-07-28/endpoints"
+    },
+    "name": "Qwen: Qwen Plus 0728",
+    "canonical_slug": "qwen/qwen-plus-2025-07-28"
+  },
+  {
+    "id": "nvidia/nemotron-nano-9b-v2:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-nano-9b-v2/endpoints"
+    },
+    "name": "NVIDIA: Nemotron Nano 9B V2 (free)",
+    "canonical_slug": "nvidia/nemotron-nano-9b-v2"
+  },
+  {
+    "id": "nvidia/nemotron-nano-9b-v2",
+    "pricing": {
+      "prompt": "0.00000004",
+      "completion": "0.00000016"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/nemotron-nano-9b-v2/endpoints"
+    },
+    "name": "NVIDIA: Nemotron Nano 9B V2",
+    "canonical_slug": "nvidia/nemotron-nano-9b-v2"
+  },
+  {
+    "id": "moonshotai/kimi-k2-0905",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/moonshotai/kimi-k2-0905/endpoints"
+    },
+    "name": "MoonshotAI: Kimi K2 0905",
+    "canonical_slug": "moonshotai/kimi-k2-0905"
+  },
+  {
+    "id": "qwen/qwen3-30b-a3b-thinking-2507",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.0000004",
+      "input_cache_read": "0.00000008"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-30b-a3b-thinking-2507/endpoints"
+    },
+    "name": "Qwen: Qwen3 30B A3B Thinking 2507",
+    "canonical_slug": "qwen/qwen3-30b-a3b-thinking-2507"
+  },
+  {
+    "id": "x-ai/grok-code-fast-1",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000015",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000002"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-code-fast-1/endpoints"
+    },
+    "name": "xAI: Grok Code Fast 1",
+    "canonical_slug": "x-ai/grok-code-fast-1"
+  },
+  {
+    "id": "nousresearch/hermes-4-70b",
+    "pricing": {
+      "prompt": "0.00000013",
+      "completion": "0.0000004"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-4-70b/endpoints"
+    },
+    "name": "Nous: Hermes 4 70B",
+    "canonical_slug": "nousresearch/hermes-4-70b"
+  },
+  {
+    "id": "nousresearch/hermes-4-405b",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000003"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-4-405b/endpoints"
+    },
+    "name": "Nous: Hermes 4 405B",
+    "canonical_slug": "nousresearch/hermes-4-405b"
+  },
+  {
+    "id": "deepseek/deepseek-chat-v3.1",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-chat-v3.1/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3.1",
+    "canonical_slug": "deepseek/deepseek-chat-v3.1"
+  },
+  {
+    "id": "openai/gpt-4o-audio-preview",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001",
+      "audio": "0.00004"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-audio-preview/endpoints"
+    },
+    "name": "OpenAI: GPT-4o Audio",
+    "canonical_slug": "openai/gpt-4o-audio-preview"
+  },
+  {
+    "id": "mistralai/mistral-medium-3.1",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-medium-3.1/endpoints"
+    },
+    "name": "Mistral: Mistral Medium 3.1",
+    "canonical_slug": "mistralai/mistral-medium-3.1"
+  },
+  {
+    "id": "baidu/ernie-4.5-21b-a3b",
+    "pricing": {
+      "prompt": "0.00000007",
+      "completion": "0.00000028"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/ernie-4.5-21b-a3b/endpoints"
+    },
+    "name": "Baidu: ERNIE 4.5 21B A3B",
+    "canonical_slug": "baidu/ernie-4.5-21b-a3b"
+  },
+  {
+    "id": "baidu/ernie-4.5-vl-28b-a3b",
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.00000056"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/ernie-4.5-vl-28b-a3b/endpoints"
+    },
+    "name": "Baidu: ERNIE 4.5 VL 28B A3B",
+    "canonical_slug": "baidu/ernie-4.5-vl-28b-a3b"
+  },
+  {
+    "id": "z-ai/glm-4.5v",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.0000018",
+      "input_cache_read": "0.00000011"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.5v/endpoints"
+    },
+    "name": "Z.ai: GLM 4.5V",
+    "canonical_slug": "z-ai/glm-4.5v"
+  },
+  {
+    "id": "ai21/jamba-large-1.7",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008"
+    },
+    "links": {
+      "details": "/api/v1/models/ai21/jamba-large-1.7/endpoints"
+    },
+    "name": "AI21: Jamba Large 1.7",
+    "canonical_slug": "ai21/jamba-large-1.7"
+  },
+  {
+    "id": "openai/gpt-5-chat",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-chat-2025-08-07/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Chat",
+    "canonical_slug": "openai/gpt-5-chat-2025-08-07"
+  },
+  {
+    "id": "openai/gpt-5",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "input_cache_read": "0.000000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-2025-08-07/endpoints"
+    },
+    "name": "OpenAI: GPT-5",
+    "canonical_slug": "openai/gpt-5-2025-08-07"
+  },
+  {
+    "id": "openai/gpt-5-mini",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.000002",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000025"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-mini-2025-08-07/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Mini",
+    "canonical_slug": "openai/gpt-5-mini-2025-08-07"
+  },
+  {
+    "id": "openai/gpt-5-nano",
+    "pricing": {
+      "prompt": "0.00000005",
+      "completion": "0.0000004",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-5-nano-2025-08-07/endpoints"
+    },
+    "name": "OpenAI: GPT-5 Nano",
+    "canonical_slug": "openai/gpt-5-nano-2025-08-07"
+  },
+  {
+    "id": "openai/gpt-oss-120b:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-oss-120b/endpoints"
+    },
+    "name": "OpenAI: gpt-oss-120b (free)",
+    "canonical_slug": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "openai/gpt-oss-120b",
+    "pricing": {
+      "prompt": "0.000000039",
+      "completion": "0.00000019"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-oss-120b/endpoints"
+    },
+    "name": "OpenAI: gpt-oss-120b",
+    "canonical_slug": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "openai/gpt-oss-20b:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-oss-20b/endpoints"
+    },
+    "name": "OpenAI: gpt-oss-20b (free)",
+    "canonical_slug": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "openai/gpt-oss-20b",
+    "pricing": {
+      "prompt": "0.00000003",
+      "completion": "0.00000014"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-oss-20b/endpoints"
+    },
+    "name": "OpenAI: gpt-oss-20b",
+    "canonical_slug": "openai/gpt-oss-20b"
+  },
+  {
+    "id": "anthropic/claude-opus-4.1",
+    "pricing": {
+      "prompt": "0.000015",
+      "completion": "0.000075",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000015",
+      "input_cache_write": "0.00001875"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4.1-opus-20250805/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4.1",
+    "canonical_slug": "anthropic/claude-4.1-opus-20250805"
+  },
+  {
+    "id": "mistralai/codestral-2508",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000009",
+      "input_cache_read": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
+    },
+    "name": "Mistral: Codestral 2508",
+    "canonical_slug": "mistralai/codestral-2508"
+  },
+  {
+    "id": "qwen/qwen3-coder-30b-a3b-instruct",
+    "pricing": {
+      "prompt": "0.00000007",
+      "completion": "0.00000027"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-30b-a3b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+    "canonical_slug": "qwen/qwen3-coder-30b-a3b-instruct"
+  },
+  {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507",
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-30b-a3b-instruct-2507/endpoints"
+    },
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507"
+  },
+  {
+    "id": "z-ai/glm-4.5",
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.0000022",
+      "input_cache_read": "0.00000011"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.5/endpoints"
+    },
+    "name": "Z.ai: GLM 4.5",
+    "canonical_slug": "z-ai/glm-4.5"
+  },
+  {
+    "id": "z-ai/glm-4.5-air:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.5-air/endpoints"
+    },
+    "name": "Z.ai: GLM 4.5 Air (free)",
+    "canonical_slug": "z-ai/glm-4.5-air"
+  },
+  {
+    "id": "z-ai/glm-4.5-air",
+    "pricing": {
+      "prompt": "0.00000013",
+      "completion": "0.00000085",
+      "input_cache_read": "0.000000025"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4.5-air/endpoints"
+    },
+    "name": "Z.ai: GLM 4.5 Air",
+    "canonical_slug": "z-ai/glm-4.5-air"
+  },
+  {
+    "id": "qwen/qwen3-235b-a22b-thinking-2507",
+    "pricing": {
+      "prompt": "0.0000001495",
+      "completion": "0.000001495"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-235b-a22b-thinking-2507/endpoints"
+    },
+    "name": "Qwen: Qwen3 235B A22B Thinking 2507",
+    "canonical_slug": "qwen/qwen3-235b-a22b-thinking-2507"
+  },
+  {
+    "id": "z-ai/glm-4-32b",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/z-ai/glm-4-32b-0414/endpoints"
+    },
+    "name": "Z.ai: GLM 4 32B ",
+    "canonical_slug": "z-ai/glm-4-32b-0414"
+  },
+  {
+    "id": "qwen/qwen3-coder:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-480b-a35b-07-25/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder 480B A35B (free)",
+    "canonical_slug": "qwen/qwen3-coder-480b-a35b-07-25"
+  },
+  {
+    "id": "qwen/qwen3-coder",
+    "pricing": {
+      "prompt": "0.00000022",
+      "completion": "0.000001",
+      "input_cache_read": "0.000000022"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-coder-480b-a35b-07-25/endpoints"
+    },
+    "name": "Qwen: Qwen3 Coder 480B A35B",
+    "canonical_slug": "qwen/qwen3-coder-480b-a35b-07-25"
+  },
+  {
+    "id": "bytedance/ui-tars-1.5-7b",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000002",
+      "input_cache_read": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/bytedance/ui-tars-1.5-7b/endpoints"
+    },
+    "name": "ByteDance: UI-TARS 7B ",
+    "canonical_slug": "bytedance/ui-tars-1.5-7b"
+  },
+  {
+    "id": "google/gemini-2.5-flash-lite",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "image": "0.0000001",
+      "audio": "0.0000003",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000004",
+      "input_cache_read": "0.00000001",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-flash-lite/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Flash Lite",
+    "canonical_slug": "google/gemini-2.5-flash-lite"
+  },
+  {
+    "id": "qwen/qwen3-235b-a22b-2507",
+    "pricing": {
+      "prompt": "0.000000071",
+      "completion": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-235b-a22b-07-25/endpoints"
+    },
+    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "canonical_slug": "qwen/qwen3-235b-a22b-07-25"
+  },
+  {
+    "id": "switchpoint/router",
+    "pricing": {
+      "prompt": "0.00000085",
+      "completion": "0.0000034"
+    },
+    "links": {
+      "details": "/api/v1/models/switchpoint/router/endpoints"
+    },
+    "name": "Switchpoint Router",
+    "canonical_slug": "switchpoint/router"
+  },
+  {
+    "id": "moonshotai/kimi-k2",
+    "pricing": {
+      "prompt": "0.00000057",
+      "completion": "0.0000023"
+    },
+    "links": {
+      "details": "/api/v1/models/moonshotai/kimi-k2/endpoints"
+    },
+    "name": "MoonshotAI: Kimi K2 0711",
+    "canonical_slug": "moonshotai/kimi-k2"
+  },
+  {
+    "id": "mistralai/devstral-medium",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/devstral-medium-2507/endpoints"
+    },
+    "name": "Mistral: Devstral Medium",
+    "canonical_slug": "mistralai/devstral-medium-2507"
+  },
+  {
+    "id": "mistralai/devstral-small",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000003",
+      "input_cache_read": "0.00000001"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/devstral-small-2507/endpoints"
+    },
+    "name": "Mistral: Devstral Small 1.1",
+    "canonical_slug": "mistralai/devstral-small-2507"
+  },
+  {
+    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/venice/uncensored/endpoints"
+    },
+    "name": "Venice: Uncensored (free)",
+    "canonical_slug": "venice/uncensored"
+  },
+  {
+    "id": "x-ai/grok-4",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-4-07-09/endpoints"
+    },
+    "name": "xAI: Grok 4",
+    "canonical_slug": "x-ai/grok-4-07-09"
+  },
+  {
+    "id": "google/gemma-3n-e2b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3n-e2b-it/endpoints"
+    },
+    "name": "Google: Gemma 3n 2B (free)",
+    "canonical_slug": "google/gemma-3n-e2b-it"
+  },
+  {
+    "id": "tencent/hunyuan-a13b-instruct",
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.00000057"
+    },
+    "links": {
+      "details": "/api/v1/models/tencent/hunyuan-a13b-instruct/endpoints"
+    },
+    "name": "Tencent: Hunyuan A13B Instruct",
+    "canonical_slug": "tencent/hunyuan-a13b-instruct"
+  },
+  {
+    "id": "tngtech/deepseek-r1t2-chimera",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000011",
+      "input_cache_read": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/tngtech/deepseek-r1t2-chimera/endpoints"
+    },
+    "name": "TNG: DeepSeek R1T2 Chimera",
+    "canonical_slug": "tngtech/deepseek-r1t2-chimera"
+  },
+  {
+    "id": "morph/morph-v3-large",
+    "pricing": {
+      "prompt": "0.0000009",
+      "completion": "0.0000019"
+    },
+    "links": {
+      "details": "/api/v1/models/morph/morph-v3-large/endpoints"
+    },
+    "name": "Morph: Morph V3 Large",
+    "canonical_slug": "morph/morph-v3-large"
+  },
+  {
+    "id": "morph/morph-v3-fast",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000012"
+    },
+    "links": {
+      "details": "/api/v1/models/morph/morph-v3-fast/endpoints"
+    },
+    "name": "Morph: Morph V3 Fast",
+    "canonical_slug": "morph/morph-v3-fast"
+  },
+  {
+    "id": "baidu/ernie-4.5-vl-424b-a47b",
+    "pricing": {
+      "prompt": "0.00000042",
+      "completion": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/ernie-4.5-vl-424b-a47b/endpoints"
+    },
+    "name": "Baidu: ERNIE 4.5 VL 424B A47B ",
+    "canonical_slug": "baidu/ernie-4.5-vl-424b-a47b"
+  },
+  {
+    "id": "baidu/ernie-4.5-300b-a47b",
+    "pricing": {
+      "prompt": "0.00000028",
+      "completion": "0.0000011"
+    },
+    "links": {
+      "details": "/api/v1/models/baidu/ernie-4.5-300b-a47b/endpoints"
+    },
+    "name": "Baidu: ERNIE 4.5 300B A47B ",
+    "canonical_slug": "baidu/ernie-4.5-300b-a47b"
+  },
+  {
+    "id": "mistralai/mistral-small-3.2-24b-instruct",
+    "pricing": {
+      "prompt": "0.000000075",
+      "completion": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-small-3.2-24b-instruct-2506/endpoints"
+    },
+    "name": "Mistral: Mistral Small 3.2 24B",
+    "canonical_slug": "mistralai/mistral-small-3.2-24b-instruct-2506"
+  },
+  {
+    "id": "minimax/minimax-m1",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.0000022"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-m1/endpoints"
+    },
+    "name": "MiniMax: MiniMax M1",
+    "canonical_slug": "minimax/minimax-m1"
+  },
+  {
+    "id": "google/gemini-2.5-flash",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000025",
+      "image": "0.0000003",
+      "audio": "0.000001",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000025",
+      "input_cache_read": "0.00000003",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-flash/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Flash",
+    "canonical_slug": "google/gemini-2.5-flash"
+  },
+  {
+    "id": "google/gemini-2.5-pro",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "image": "0.00000125",
+      "audio": "0.00000125",
+      "web_search": "0.014",
+      "internal_reasoning": "0.00001",
+      "input_cache_read": "0.000000125",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-pro/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Pro",
+    "canonical_slug": "google/gemini-2.5-pro"
+  },
+  {
+    "id": "openai/o3-pro",
+    "pricing": {
+      "prompt": "0.00002",
+      "completion": "0.00008",
+      "web_search": "0.01"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o3-pro-2025-06-10/endpoints"
+    },
+    "name": "OpenAI: o3 Pro",
+    "canonical_slug": "openai/o3-pro-2025-06-10"
+  },
+  {
+    "id": "x-ai/grok-3-mini",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000005",
+      "web_search": "0.005",
+      "input_cache_read": "0.000000075"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-3-mini/endpoints"
+    },
+    "name": "xAI: Grok 3 Mini",
+    "canonical_slug": "x-ai/grok-3-mini"
+  },
+  {
+    "id": "x-ai/grok-3",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-3/endpoints"
+    },
+    "name": "xAI: Grok 3",
+    "canonical_slug": "x-ai/grok-3"
+  },
+  {
+    "id": "google/gemini-2.5-pro-preview",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "image": "0.00000125",
+      "audio": "0.00000125",
+      "web_search": "0.014",
+      "internal_reasoning": "0.00001",
+      "input_cache_read": "0.000000125",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-pro-preview-06-05/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Pro Preview 06-05",
+    "canonical_slug": "google/gemini-2.5-pro-preview-06-05"
+  },
+  {
+    "id": "deepseek/deepseek-r1-0528",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.00000215",
+      "input_cache_read": "0.00000035"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-r1-0528/endpoints"
+    },
+    "name": "DeepSeek: R1 0528",
+    "canonical_slug": "deepseek/deepseek-r1-0528"
+  },
+  {
+    "id": "anthropic/claude-opus-4",
+    "pricing": {
+      "prompt": "0.000015",
+      "completion": "0.000075",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000015",
+      "input_cache_write": "0.00001875"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4-opus-20250522/endpoints"
+    },
+    "name": "Anthropic: Claude Opus 4",
+    "canonical_slug": "anthropic/claude-4-opus-20250522"
+  },
+  {
+    "id": "anthropic/claude-sonnet-4",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000003",
+      "input_cache_write": "0.00000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-4-sonnet-20250522/endpoints"
+    },
+    "name": "Anthropic: Claude Sonnet 4",
+    "canonical_slug": "anthropic/claude-4-sonnet-20250522"
+  },
+  {
+    "id": "google/gemma-3n-e4b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3n-e4b-it/endpoints"
+    },
+    "name": "Google: Gemma 3n 4B (free)",
+    "canonical_slug": "google/gemma-3n-e4b-it"
+  },
+  {
+    "id": "google/gemma-3n-e4b-it",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.00000012"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3n-e4b-it/endpoints"
+    },
+    "name": "Google: Gemma 3n 4B",
+    "canonical_slug": "google/gemma-3n-e4b-it"
+  },
+  {
+    "id": "mistralai/mistral-medium-3",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.000002",
+      "input_cache_read": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-medium-3/endpoints"
+    },
+    "name": "Mistral: Mistral Medium 3",
+    "canonical_slug": "mistralai/mistral-medium-3"
+  },
+  {
+    "id": "google/gemini-2.5-pro-preview-05-06",
+    "pricing": {
+      "prompt": "0.00000125",
+      "completion": "0.00001",
+      "image": "0.00000125",
+      "audio": "0.00000125",
+      "web_search": "0.014",
+      "internal_reasoning": "0.00001",
+      "input_cache_read": "0.000000125",
+      "input_cache_write": "0.000000375"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.5-pro-preview-03-25/endpoints"
+    },
+    "name": "Google: Gemini 2.5 Pro Preview 05-06",
+    "canonical_slug": "google/gemini-2.5-pro-preview-03-25"
+  },
+  {
+    "id": "arcee-ai/spotlight",
+    "pricing": {
+      "prompt": "0.00000018",
+      "completion": "0.00000018"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/spotlight/endpoints"
+    },
+    "name": "Arcee AI: Spotlight",
+    "canonical_slug": "arcee-ai/spotlight"
+  },
+  {
+    "id": "arcee-ai/maestro-reasoning",
+    "pricing": {
+      "prompt": "0.0000009",
+      "completion": "0.0000033"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/maestro-reasoning/endpoints"
+    },
+    "name": "Arcee AI: Maestro Reasoning",
+    "canonical_slug": "arcee-ai/maestro-reasoning"
+  },
+  {
+    "id": "arcee-ai/virtuoso-large",
+    "pricing": {
+      "prompt": "0.00000075",
+      "completion": "0.0000012"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/virtuoso-large/endpoints"
+    },
+    "name": "Arcee AI: Virtuoso Large",
+    "canonical_slug": "arcee-ai/virtuoso-large"
+  },
+  {
+    "id": "arcee-ai/coder-large",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.0000008"
+    },
+    "links": {
+      "details": "/api/v1/models/arcee-ai/coder-large/endpoints"
+    },
+    "name": "Arcee AI: Coder Large",
+    "canonical_slug": "arcee-ai/coder-large"
+  },
+  {
+    "id": "meta-llama/llama-guard-4-12b",
+    "pricing": {
+      "prompt": "0.00000018",
+      "completion": "0.00000018"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-guard-4-12b/endpoints"
+    },
+    "name": "Meta: Llama Guard 4 12B",
+    "canonical_slug": "meta-llama/llama-guard-4-12b"
+  },
+  {
+    "id": "qwen/qwen3-30b-a3b",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.00000028"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-30b-a3b-04-28/endpoints"
+    },
+    "name": "Qwen: Qwen3 30B A3B",
+    "canonical_slug": "qwen/qwen3-30b-a3b-04-28"
+  },
+  {
+    "id": "qwen/qwen3-8b",
+    "pricing": {
+      "prompt": "0.00000005",
+      "completion": "0.0000004",
+      "input_cache_read": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-8b-04-28/endpoints"
+    },
+    "name": "Qwen: Qwen3 8B",
+    "canonical_slug": "qwen/qwen3-8b-04-28"
+  },
+  {
+    "id": "qwen/qwen3-14b",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.00000024"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-14b-04-28/endpoints"
+    },
+    "name": "Qwen: Qwen3 14B",
+    "canonical_slug": "qwen/qwen3-14b-04-28"
+  },
+  {
+    "id": "qwen/qwen3-32b",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-32b-04-28/endpoints"
+    },
+    "name": "Qwen: Qwen3 32B",
+    "canonical_slug": "qwen/qwen3-32b-04-28"
+  },
+  {
+    "id": "qwen/qwen3-235b-a22b",
+    "pricing": {
+      "prompt": "0.000000455",
+      "completion": "0.00000182"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen3-235b-a22b-04-28/endpoints"
+    },
+    "name": "Qwen: Qwen3 235B A22B",
+    "canonical_slug": "qwen/qwen3-235b-a22b-04-28"
+  },
+  {
+    "id": "openai/o4-mini-high",
+    "pricing": {
+      "prompt": "0.0000011",
+      "completion": "0.0000044",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000275"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o4-mini-high-2025-04-16/endpoints"
+    },
+    "name": "OpenAI: o4 Mini High",
+    "canonical_slug": "openai/o4-mini-high-2025-04-16"
+  },
+  {
+    "id": "openai/o3",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o3-2025-04-16/endpoints"
+    },
+    "name": "OpenAI: o3",
+    "canonical_slug": "openai/o3-2025-04-16"
+  },
+  {
+    "id": "openai/o4-mini",
+    "pricing": {
+      "prompt": "0.0000011",
+      "completion": "0.0000044",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000275"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o4-mini-2025-04-16/endpoints"
+    },
+    "name": "OpenAI: o4 Mini",
+    "canonical_slug": "openai/o4-mini-2025-04-16"
+  },
+  {
+    "id": "openai/gpt-4.1",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008",
+      "input_cache_read": "0.0000005"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4.1-2025-04-14/endpoints"
+    },
+    "name": "OpenAI: GPT-4.1",
+    "canonical_slug": "openai/gpt-4.1-2025-04-14"
+  },
+  {
+    "id": "openai/gpt-4.1-mini",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.0000016",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4.1-mini-2025-04-14/endpoints"
+    },
+    "name": "OpenAI: GPT-4.1 Mini",
+    "canonical_slug": "openai/gpt-4.1-mini-2025-04-14"
+  },
+  {
+    "id": "openai/gpt-4.1-nano",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "web_search": "0.01",
+      "input_cache_read": "0.000000025"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4.1-nano-2025-04-14/endpoints"
+    },
+    "name": "OpenAI: GPT-4.1 Nano",
+    "canonical_slug": "openai/gpt-4.1-nano-2025-04-14"
+  },
+  {
+    "id": "alfredpros/codellama-7b-instruct-solidity",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000012"
+    },
+    "links": {
+      "details": "/api/v1/models/alfredpros/codellama-7b-instruct-solidity/endpoints"
+    },
+    "name": "AlfredPros: CodeLLaMa 7B Instruct Solidity",
+    "canonical_slug": "alfredpros/codellama-7b-instruct-solidity"
+  },
+  {
+    "id": "x-ai/grok-3-mini-beta",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000005",
+      "web_search": "0.005",
+      "input_cache_read": "0.000000075"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-3-mini-beta/endpoints"
+    },
+    "name": "xAI: Grok 3 Mini Beta",
+    "canonical_slug": "x-ai/grok-3-mini-beta"
+  },
+  {
+    "id": "x-ai/grok-3-beta",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.005",
+      "input_cache_read": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/x-ai/grok-3-beta/endpoints"
+    },
+    "name": "xAI: Grok 3 Beta",
+    "canonical_slug": "x-ai/grok-3-beta"
+  },
+  {
+    "id": "meta-llama/llama-4-maverick",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-4-maverick-17b-128e-instruct/endpoints"
+    },
+    "name": "Meta: Llama 4 Maverick",
+    "canonical_slug": "meta-llama/llama-4-maverick-17b-128e-instruct"
+  },
+  {
+    "id": "meta-llama/llama-4-scout",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-4-scout-17b-16e-instruct/endpoints"
+    },
+    "name": "Meta: Llama 4 Scout",
+    "canonical_slug": "meta-llama/llama-4-scout-17b-16e-instruct"
+  },
+  {
+    "id": "deepseek/deepseek-chat-v3-0324",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.00000077",
+      "input_cache_read": "0.000000135"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-chat-v3-0324/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3 0324",
+    "canonical_slug": "deepseek/deepseek-chat-v3-0324"
+  },
+  {
+    "id": "openai/o1-pro",
+    "pricing": {
+      "prompt": "0.00015",
+      "completion": "0.0006"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o1-pro/endpoints"
+    },
+    "name": "OpenAI: o1-pro",
+    "canonical_slug": "openai/o1-pro"
+  },
+  {
+    "id": "mistralai/mistral-small-3.1-24b-instruct",
+    "pricing": {
+      "prompt": "0.00000035",
+      "completion": "0.00000056"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-small-3.1-24b-instruct-2503/endpoints"
+    },
+    "name": "Mistral: Mistral Small 3.1 24B",
+    "canonical_slug": "mistralai/mistral-small-3.1-24b-instruct-2503"
+  },
+  {
+    "id": "google/gemma-3-4b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-4b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 4B (free)",
+    "canonical_slug": "google/gemma-3-4b-it"
+  },
+  {
+    "id": "google/gemma-3-4b-it",
+    "pricing": {
+      "prompt": "0.00000004",
+      "completion": "0.00000008"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-4b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 4B",
+    "canonical_slug": "google/gemma-3-4b-it"
+  },
+  {
+    "id": "google/gemma-3-12b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-12b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 12B (free)",
+    "canonical_slug": "google/gemma-3-12b-it"
+  },
+  {
+    "id": "google/gemma-3-12b-it",
+    "pricing": {
+      "prompt": "0.00000004",
+      "completion": "0.00000013"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-12b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 12B",
+    "canonical_slug": "google/gemma-3-12b-it"
+  },
+  {
+    "id": "cohere/command-a",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001"
+    },
+    "links": {
+      "details": "/api/v1/models/cohere/command-a-03-2025/endpoints"
+    },
+    "name": "Cohere: Command A",
+    "canonical_slug": "cohere/command-a-03-2025"
+  },
+  {
+    "id": "openai/gpt-4o-mini-search-preview",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "web_search": "0.0275"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-mini-search-preview-2025-03-11/endpoints"
+    },
+    "name": "OpenAI: GPT-4o-mini Search Preview",
+    "canonical_slug": "openai/gpt-4o-mini-search-preview-2025-03-11"
+  },
+  {
+    "id": "openai/gpt-4o-search-preview",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001",
+      "web_search": "0.035"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-search-preview-2025-03-11/endpoints"
+    },
+    "name": "OpenAI: GPT-4o Search Preview",
+    "canonical_slug": "openai/gpt-4o-search-preview-2025-03-11"
+  },
+  {
+    "id": "rekaai/reka-flash-3",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/rekaai/reka-flash-3/endpoints"
+    },
+    "name": "Reka Flash 3",
+    "canonical_slug": "rekaai/reka-flash-3"
+  },
+  {
+    "id": "google/gemma-3-27b-it:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-27b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 27B (free)",
+    "canonical_slug": "google/gemma-3-27b-it"
+  },
+  {
+    "id": "google/gemma-3-27b-it",
+    "pricing": {
+      "prompt": "0.00000008",
+      "completion": "0.00000016"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-3-27b-it/endpoints"
+    },
+    "name": "Google: Gemma 3 27B",
+    "canonical_slug": "google/gemma-3-27b-it"
+  },
+  {
+    "id": "thedrummer/skyfall-36b-v2",
+    "pricing": {
+      "prompt": "0.00000055",
+      "completion": "0.0000008",
+      "input_cache_read": "0.00000025"
+    },
+    "links": {
+      "details": "/api/v1/models/thedrummer/skyfall-36b-v2/endpoints"
+    },
+    "name": "TheDrummer: Skyfall 36B V2",
+    "canonical_slug": "thedrummer/skyfall-36b-v2"
+  },
+  {
+    "id": "perplexity/sonar-reasoning-pro",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008",
+      "web_search": "0.005"
+    },
+    "links": {
+      "details": "/api/v1/models/perplexity/sonar-reasoning-pro/endpoints"
+    },
+    "name": "Perplexity: Sonar Reasoning Pro",
+    "canonical_slug": "perplexity/sonar-reasoning-pro"
+  },
+  {
+    "id": "perplexity/sonar-pro",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.005"
+    },
+    "links": {
+      "details": "/api/v1/models/perplexity/sonar-pro/endpoints"
+    },
+    "name": "Perplexity: Sonar Pro",
+    "canonical_slug": "perplexity/sonar-pro"
+  },
+  {
+    "id": "perplexity/sonar-deep-research",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000008",
+      "web_search": "0.005",
+      "internal_reasoning": "0.000003"
+    },
+    "links": {
+      "details": "/api/v1/models/perplexity/sonar-deep-research/endpoints"
+    },
+    "name": "Perplexity: Sonar Deep Research",
+    "canonical_slug": "perplexity/sonar-deep-research"
+  },
+  {
+    "id": "qwen/qwq-32b",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.00000058"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwq-32b/endpoints"
+    },
+    "name": "Qwen: QwQ 32B",
+    "canonical_slug": "qwen/qwq-32b"
+  },
+  {
+    "id": "google/gemini-2.0-flash-lite-001",
+    "pricing": {
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "image": "0.000000075",
+      "audio": "0.000000075",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.0-flash-lite-001/endpoints"
+    },
+    "name": "Google: Gemini 2.0 Flash Lite",
+    "canonical_slug": "google/gemini-2.0-flash-lite-001"
+  },
+  {
+    "id": "anthropic/claude-3.7-sonnet",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000003",
+      "input_cache_write": "0.00000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-3-7-sonnet-20250219/endpoints"
+    },
+    "name": "Anthropic: Claude 3.7 Sonnet",
+    "canonical_slug": "anthropic/claude-3-7-sonnet-20250219"
+  },
+  {
+    "id": "anthropic/claude-3.7-sonnet:thinking",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000003",
+      "input_cache_write": "0.00000375"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-3-7-sonnet-20250219/endpoints"
+    },
+    "name": "Anthropic: Claude 3.7 Sonnet (thinking)",
+    "canonical_slug": "anthropic/claude-3-7-sonnet-20250219"
+  },
+  {
+    "id": "mistralai/mistral-saba",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000006",
+      "input_cache_read": "0.00000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-saba-2502/endpoints"
+    },
+    "name": "Mistral: Saba",
+    "canonical_slug": "mistralai/mistral-saba-2502"
+  },
+  {
+    "id": "meta-llama/llama-guard-3-8b",
+    "pricing": {
+      "prompt": "0.00000048",
+      "completion": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-guard-3-8b/endpoints"
+    },
+    "name": "Llama Guard 3 8B",
+    "canonical_slug": "meta-llama/llama-guard-3-8b"
+  },
+  {
+    "id": "openai/o3-mini-high",
+    "pricing": {
+      "prompt": "0.0000011",
+      "completion": "0.0000044",
+      "input_cache_read": "0.00000055"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o3-mini-high-2025-01-31/endpoints"
+    },
+    "name": "OpenAI: o3 Mini High",
+    "canonical_slug": "openai/o3-mini-high-2025-01-31"
+  },
+  {
+    "id": "google/gemini-2.0-flash-001",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "image": "0.0000001",
+      "audio": "0.0000007",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000004",
+      "input_cache_read": "0.000000025",
+      "input_cache_write": "0.00000008333333333333334"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemini-2.0-flash-001/endpoints"
+    },
+    "name": "Google: Gemini 2.0 Flash",
+    "canonical_slug": "google/gemini-2.0-flash-001"
+  },
+  {
+    "id": "qwen/qwen-vl-plus",
+    "pricing": {
+      "prompt": "0.0000001365",
+      "completion": "0.0000004095",
+      "input_cache_read": "0.0000000273"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-vl-plus/endpoints"
+    },
+    "name": "Qwen: Qwen VL Plus",
+    "canonical_slug": "qwen/qwen-vl-plus"
+  },
+  {
+    "id": "aion-labs/aion-1.0",
+    "pricing": {
+      "prompt": "0.000004",
+      "completion": "0.000008"
+    },
+    "links": {
+      "details": "/api/v1/models/aion-labs/aion-1.0/endpoints"
+    },
+    "name": "AionLabs: Aion-1.0",
+    "canonical_slug": "aion-labs/aion-1.0"
+  },
+  {
+    "id": "aion-labs/aion-1.0-mini",
+    "pricing": {
+      "prompt": "0.0000007",
+      "completion": "0.0000014"
+    },
+    "links": {
+      "details": "/api/v1/models/aion-labs/aion-1.0-mini/endpoints"
+    },
+    "name": "AionLabs: Aion-1.0-Mini",
+    "canonical_slug": "aion-labs/aion-1.0-mini"
+  },
+  {
+    "id": "aion-labs/aion-rp-llama-3.1-8b",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000016"
+    },
+    "links": {
+      "details": "/api/v1/models/aion-labs/aion-rp-llama-3.1-8b/endpoints"
+    },
+    "name": "AionLabs: Aion-RP 1.0 (8B)",
+    "canonical_slug": "aion-labs/aion-rp-llama-3.1-8b"
+  },
+  {
+    "id": "qwen/qwen-vl-max",
+    "pricing": {
+      "prompt": "0.00000052",
+      "completion": "0.00000208"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-vl-max-2025-01-25/endpoints"
+    },
+    "name": "Qwen: Qwen VL Max",
+    "canonical_slug": "qwen/qwen-vl-max-2025-01-25"
+  },
+  {
+    "id": "qwen/qwen-turbo",
+    "pricing": {
+      "prompt": "0.0000000325",
+      "completion": "0.00000013",
+      "input_cache_read": "0.0000000065"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-turbo-2024-11-01/endpoints"
+    },
+    "name": "Qwen: Qwen-Turbo",
+    "canonical_slug": "qwen/qwen-turbo-2024-11-01"
+  },
+  {
+    "id": "qwen/qwen2.5-vl-72b-instruct",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen2.5-vl-72b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen2.5 VL 72B Instruct",
+    "canonical_slug": "qwen/qwen2.5-vl-72b-instruct"
+  },
+  {
+    "id": "qwen/qwen-plus",
+    "pricing": {
+      "prompt": "0.00000026",
+      "completion": "0.00000078",
+      "input_cache_read": "0.000000052",
+      "input_cache_write": "0.000000325"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-plus-2025-01-25/endpoints"
+    },
+    "name": "Qwen: Qwen-Plus",
+    "canonical_slug": "qwen/qwen-plus-2025-01-25"
+  },
+  {
+    "id": "qwen/qwen-max",
+    "pricing": {
+      "prompt": "0.00000104",
+      "completion": "0.00000416",
+      "input_cache_read": "0.000000208"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-max-2025-01-25/endpoints"
+    },
+    "name": "Qwen: Qwen-Max ",
+    "canonical_slug": "qwen/qwen-max-2025-01-25"
+  },
+  {
+    "id": "openai/o3-mini",
+    "pricing": {
+      "prompt": "0.0000011",
+      "completion": "0.0000044",
+      "input_cache_read": "0.00000055"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o3-mini-2025-01-31/endpoints"
+    },
+    "name": "OpenAI: o3 Mini",
+    "canonical_slug": "openai/o3-mini-2025-01-31"
+  },
+  {
+    "id": "mistralai/mistral-small-24b-instruct-2501",
+    "pricing": {
+      "prompt": "0.00000005",
+      "completion": "0.00000008"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-small-24b-instruct-2501/endpoints"
+    },
+    "name": "Mistral: Mistral Small 3",
+    "canonical_slug": "mistralai/mistral-small-24b-instruct-2501"
+  },
+  {
+    "id": "deepseek/deepseek-r1-distill-qwen-32b",
+    "pricing": {
+      "prompt": "0.00000029",
+      "completion": "0.00000029"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-r1-distill-qwen-32b/endpoints"
+    },
+    "name": "DeepSeek: R1 Distill Qwen 32B",
+    "canonical_slug": "deepseek/deepseek-r1-distill-qwen-32b"
+  },
+  {
+    "id": "perplexity/sonar",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000001",
+      "web_search": "0.005"
+    },
+    "links": {
+      "details": "/api/v1/models/perplexity/sonar/endpoints"
+    },
+    "name": "Perplexity: Sonar",
+    "canonical_slug": "perplexity/sonar"
+  },
+  {
+    "id": "deepseek/deepseek-r1-distill-llama-70b",
+    "pricing": {
+      "prompt": "0.0000007",
+      "completion": "0.0000008"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-r1-distill-llama-70b/endpoints"
+    },
+    "name": "DeepSeek: R1 Distill Llama 70B",
+    "canonical_slug": "deepseek/deepseek-r1-distill-llama-70b"
+  },
+  {
+    "id": "deepseek/deepseek-r1",
+    "pricing": {
+      "prompt": "0.0000007",
+      "completion": "0.0000025"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-r1/endpoints"
+    },
+    "name": "DeepSeek: R1",
+    "canonical_slug": "deepseek/deepseek-r1"
+  },
+  {
+    "id": "minimax/minimax-01",
+    "pricing": {
+      "prompt": "0.0000002",
+      "completion": "0.0000011"
+    },
+    "links": {
+      "details": "/api/v1/models/minimax/minimax-01/endpoints"
+    },
+    "name": "MiniMax: MiniMax-01",
+    "canonical_slug": "minimax/minimax-01"
+  },
+  {
+    "id": "microsoft/phi-4",
+    "pricing": {
+      "prompt": "0.000000065",
+      "completion": "0.00000014"
+    },
+    "links": {
+      "details": "/api/v1/models/microsoft/phi-4/endpoints"
+    },
+    "name": "Microsoft: Phi 4",
+    "canonical_slug": "microsoft/phi-4"
+  },
+  {
+    "id": "sao10k/l3.1-70b-hanami-x1",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000003"
+    },
+    "links": {
+      "details": "/api/v1/models/sao10k/l3.1-70b-hanami-x1/endpoints"
+    },
+    "name": "Sao10K: Llama 3.1 70B Hanami x1",
+    "canonical_slug": "sao10k/l3.1-70b-hanami-x1"
+  },
+  {
+    "id": "deepseek/deepseek-chat",
+    "pricing": {
+      "prompt": "0.00000032",
+      "completion": "0.00000089"
+    },
+    "links": {
+      "details": "/api/v1/models/deepseek/deepseek-chat-v3/endpoints"
+    },
+    "name": "DeepSeek: DeepSeek V3",
+    "canonical_slug": "deepseek/deepseek-chat-v3"
+  },
+  {
+    "id": "sao10k/l3.3-euryale-70b",
+    "pricing": {
+      "prompt": "0.00000065",
+      "completion": "0.00000075"
+    },
+    "links": {
+      "details": "/api/v1/models/sao10k/l3.3-euryale-70b-v2.3/endpoints"
+    },
+    "name": "Sao10K: Llama 3.3 Euryale 70B",
+    "canonical_slug": "sao10k/l3.3-euryale-70b-v2.3"
+  },
+  {
+    "id": "openai/o1",
+    "pricing": {
+      "prompt": "0.000015",
+      "completion": "0.00006",
+      "input_cache_read": "0.0000075"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/o1-2024-12-17/endpoints"
+    },
+    "name": "OpenAI: o1",
+    "canonical_slug": "openai/o1-2024-12-17"
+  },
+  {
+    "id": "cohere/command-r7b-12-2024",
+    "pricing": {
+      "prompt": "0.0000000375",
+      "completion": "0.00000015"
+    },
+    "links": {
+      "details": "/api/v1/models/cohere/command-r7b-12-2024/endpoints"
+    },
+    "name": "Cohere: Command R7B (12-2024)",
+    "canonical_slug": "cohere/command-r7b-12-2024"
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.3-70b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.3 70B Instruct (free)",
+    "canonical_slug": "meta-llama/llama-3.3-70b-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.00000032"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.3-70b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.3 70B Instruct",
+    "canonical_slug": "meta-llama/llama-3.3-70b-instruct"
+  },
+  {
+    "id": "amazon/nova-lite-v1",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.00000024"
+    },
+    "links": {
+      "details": "/api/v1/models/amazon/nova-lite-v1/endpoints"
+    },
+    "name": "Amazon: Nova Lite 1.0",
+    "canonical_slug": "amazon/nova-lite-v1"
+  },
+  {
+    "id": "amazon/nova-micro-v1",
+    "pricing": {
+      "prompt": "0.000000035",
+      "completion": "0.00000014"
+    },
+    "links": {
+      "details": "/api/v1/models/amazon/nova-micro-v1/endpoints"
+    },
+    "name": "Amazon: Nova Micro 1.0",
+    "canonical_slug": "amazon/nova-micro-v1"
+  },
+  {
+    "id": "amazon/nova-pro-v1",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000032"
+    },
+    "links": {
+      "details": "/api/v1/models/amazon/nova-pro-v1/endpoints"
+    },
+    "name": "Amazon: Nova Pro 1.0",
+    "canonical_slug": "amazon/nova-pro-v1"
+  },
+  {
+    "id": "openai/gpt-4o-2024-11-20",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001",
+      "input_cache_read": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-2024-11-20/endpoints"
+    },
+    "name": "OpenAI: GPT-4o (2024-11-20)",
+    "canonical_slug": "openai/gpt-4o-2024-11-20"
+  },
+  {
+    "id": "mistralai/mistral-large-2411",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-large-2411/endpoints"
+    },
+    "name": "Mistral Large 2411",
+    "canonical_slug": "mistralai/mistral-large-2411"
+  },
+  {
+    "id": "mistralai/mistral-large-2407",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-large-2407/endpoints"
+    },
+    "name": "Mistral Large 2407",
+    "canonical_slug": "mistralai/mistral-large-2407"
+  },
+  {
+    "id": "mistralai/pixtral-large-2411",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/pixtral-large-2411/endpoints"
+    },
+    "name": "Mistral: Pixtral Large 2411",
+    "canonical_slug": "mistralai/pixtral-large-2411"
+  },
+  {
+    "id": "qwen/qwen-2.5-coder-32b-instruct",
+    "pricing": {
+      "prompt": "0.00000066",
+      "completion": "0.000001"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-2.5-coder-32b-instruct/endpoints"
+    },
+    "name": "Qwen2.5 Coder 32B Instruct",
+    "canonical_slug": "qwen/qwen-2.5-coder-32b-instruct"
+  },
+  {
+    "id": "thedrummer/unslopnemo-12b",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.0000004"
+    },
+    "links": {
+      "details": "/api/v1/models/thedrummer/unslopnemo-12b/endpoints"
+    },
+    "name": "TheDrummer: UnslopNemo 12B",
+    "canonical_slug": "thedrummer/unslopnemo-12b"
+  },
+  {
+    "id": "anthropic/claude-3.5-haiku",
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.000004",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000008",
+      "input_cache_write": "0.000001"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-3-5-haiku/endpoints"
+    },
+    "name": "Anthropic: Claude 3.5 Haiku",
+    "canonical_slug": "anthropic/claude-3-5-haiku"
+  },
+  {
+    "id": "anthracite-org/magnum-v4-72b",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000005"
+    },
+    "links": {
+      "details": "/api/v1/models/anthracite-org/magnum-v4-72b/endpoints"
+    },
+    "name": "Magnum v4 72B",
+    "canonical_slug": "anthracite-org/magnum-v4-72b"
+  },
+  {
+    "id": "qwen/qwen-2.5-7b-instruct",
+    "pricing": {
+      "prompt": "0.00000004",
+      "completion": "0.0000001"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-2.5-7b-instruct/endpoints"
+    },
+    "name": "Qwen: Qwen2.5 7B Instruct",
+    "canonical_slug": "qwen/qwen-2.5-7b-instruct"
+  },
+  {
+    "id": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "pricing": {
+      "prompt": "0.0000012",
+      "completion": "0.0000012"
+    },
+    "links": {
+      "details": "/api/v1/models/nvidia/llama-3.1-nemotron-70b-instruct/endpoints"
+    },
+    "name": "NVIDIA: Llama 3.1 Nemotron 70B Instruct",
+    "canonical_slug": "nvidia/llama-3.1-nemotron-70b-instruct"
+  },
+  {
+    "id": "inflection/inflection-3-pi",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001"
+    },
+    "links": {
+      "details": "/api/v1/models/inflection/inflection-3-pi/endpoints"
+    },
+    "name": "Inflection: Inflection 3 Pi",
+    "canonical_slug": "inflection/inflection-3-pi"
+  },
+  {
+    "id": "inflection/inflection-3-productivity",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001"
+    },
+    "links": {
+      "details": "/api/v1/models/inflection/inflection-3-productivity/endpoints"
+    },
+    "name": "Inflection: Inflection 3 Productivity",
+    "canonical_slug": "inflection/inflection-3-productivity"
+  },
+  {
+    "id": "thedrummer/rocinante-12b",
+    "pricing": {
+      "prompt": "0.00000017",
+      "completion": "0.00000043"
+    },
+    "links": {
+      "details": "/api/v1/models/thedrummer/rocinante-12b/endpoints"
+    },
+    "name": "TheDrummer: Rocinante 12B",
+    "canonical_slug": "thedrummer/rocinante-12b"
+  },
+  {
+    "id": "meta-llama/llama-3.2-1b-instruct",
+    "pricing": {
+      "prompt": "0.000000027",
+      "completion": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.2-1b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.2 1B Instruct",
+    "canonical_slug": "meta-llama/llama-3.2-1b-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3.2-11b-vision-instruct",
+    "pricing": {
+      "prompt": "0.000000245",
+      "completion": "0.000000245"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.2-11b-vision-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.2 11B Vision Instruct",
+    "canonical_slug": "meta-llama/llama-3.2-11b-vision-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3.2-3b-instruct:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.2-3b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.2 3B Instruct (free)",
+    "canonical_slug": "meta-llama/llama-3.2-3b-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3.2-3b-instruct",
+    "pricing": {
+      "prompt": "0.000000051",
+      "completion": "0.00000034"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.2-3b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.2 3B Instruct",
+    "canonical_slug": "meta-llama/llama-3.2-3b-instruct"
+  },
+  {
+    "id": "qwen/qwen-2.5-72b-instruct",
+    "pricing": {
+      "prompt": "0.00000012",
+      "completion": "0.00000039"
+    },
+    "links": {
+      "details": "/api/v1/models/qwen/qwen-2.5-72b-instruct/endpoints"
+    },
+    "name": "Qwen2.5 72B Instruct",
+    "canonical_slug": "qwen/qwen-2.5-72b-instruct"
+  },
+  {
+    "id": "cohere/command-r-08-2024",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006"
+    },
+    "links": {
+      "details": "/api/v1/models/cohere/command-r-08-2024/endpoints"
+    },
+    "name": "Cohere: Command R (08-2024)",
+    "canonical_slug": "cohere/command-r-08-2024"
+  },
+  {
+    "id": "cohere/command-r-plus-08-2024",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001"
+    },
+    "links": {
+      "details": "/api/v1/models/cohere/command-r-plus-08-2024/endpoints"
+    },
+    "name": "Cohere: Command R+ (08-2024)",
+    "canonical_slug": "cohere/command-r-plus-08-2024"
+  },
+  {
+    "id": "sao10k/l3.1-euryale-70b",
+    "pricing": {
+      "prompt": "0.00000085",
+      "completion": "0.00000085"
+    },
+    "links": {
+      "details": "/api/v1/models/sao10k/l3.1-euryale-70b/endpoints"
+    },
+    "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+    "canonical_slug": "sao10k/l3.1-euryale-70b"
+  },
+  {
+    "id": "nousresearch/hermes-3-llama-3.1-70b",
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-3-llama-3.1-70b/endpoints"
+    },
+    "name": "Nous: Hermes 3 70B Instruct",
+    "canonical_slug": "nousresearch/hermes-3-llama-3.1-70b"
+  },
+  {
+    "id": "nousresearch/hermes-3-llama-3.1-405b:free",
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-3-llama-3.1-405b/endpoints"
+    },
+    "name": "Nous: Hermes 3 405B Instruct (free)",
+    "canonical_slug": "nousresearch/hermes-3-llama-3.1-405b"
+  },
+  {
+    "id": "nousresearch/hermes-3-llama-3.1-405b",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000001"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-3-llama-3.1-405b/endpoints"
+    },
+    "name": "Nous: Hermes 3 405B Instruct",
+    "canonical_slug": "nousresearch/hermes-3-llama-3.1-405b"
+  },
+  {
+    "id": "sao10k/l3-lunaris-8b",
+    "pricing": {
+      "prompt": "0.00000004",
+      "completion": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/sao10k/l3-lunaris-8b/endpoints"
+    },
+    "name": "Sao10K: Llama 3 8B Lunaris",
+    "canonical_slug": "sao10k/l3-lunaris-8b"
+  },
+  {
+    "id": "openai/gpt-4o-2024-08-06",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001",
+      "input_cache_read": "0.00000125"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-2024-08-06/endpoints"
+    },
+    "name": "OpenAI: GPT-4o (2024-08-06)",
+    "canonical_slug": "openai/gpt-4o-2024-08-06"
+  },
+  {
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "pricing": {
+      "prompt": "0.0000004",
+      "completion": "0.0000004"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.1-70b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.1 70B Instruct",
+    "canonical_slug": "meta-llama/llama-3.1-70b-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "pricing": {
+      "prompt": "0.00000002",
+      "completion": "0.00000005"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3.1-8b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3.1 8B Instruct",
+    "canonical_slug": "meta-llama/llama-3.1-8b-instruct"
+  },
+  {
+    "id": "mistralai/mistral-nemo",
+    "pricing": {
+      "prompt": "0.00000001",
+      "completion": "0.00000003"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-nemo/endpoints"
+    },
+    "name": "Mistral: Mistral Nemo",
+    "canonical_slug": "mistralai/mistral-nemo"
+  },
+  {
+    "id": "openai/gpt-4o-mini-2024-07-18",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000075"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-mini-2024-07-18/endpoints"
+    },
+    "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+    "canonical_slug": "openai/gpt-4o-mini-2024-07-18"
+  },
+  {
+    "id": "openai/gpt-4o-mini",
+    "pricing": {
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000075"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-mini/endpoints"
+    },
+    "name": "OpenAI: GPT-4o-mini",
+    "canonical_slug": "openai/gpt-4o-mini"
+  },
+  {
+    "id": "google/gemma-2-27b-it",
+    "pricing": {
+      "prompt": "0.00000065",
+      "completion": "0.00000065"
+    },
+    "links": {
+      "details": "/api/v1/models/google/gemma-2-27b-it/endpoints"
+    },
+    "name": "Google: Gemma 2 27B",
+    "canonical_slug": "google/gemma-2-27b-it"
+  },
+  {
+    "id": "sao10k/l3-euryale-70b",
+    "pricing": {
+      "prompt": "0.00000148",
+      "completion": "0.00000148"
+    },
+    "links": {
+      "details": "/api/v1/models/sao10k/l3-euryale-70b/endpoints"
+    },
+    "name": "Sao10k: Llama 3 Euryale 70B v2.1",
+    "canonical_slug": "sao10k/l3-euryale-70b"
+  },
+  {
+    "id": "nousresearch/hermes-2-pro-llama-3-8b",
+    "pricing": {
+      "prompt": "0.00000014",
+      "completion": "0.00000014"
+    },
+    "links": {
+      "details": "/api/v1/models/nousresearch/hermes-2-pro-llama-3-8b/endpoints"
+    },
+    "name": "NousResearch: Hermes 2 Pro - Llama-3 8B",
+    "canonical_slug": "nousresearch/hermes-2-pro-llama-3-8b"
+  },
+  {
+    "id": "openai/gpt-4o-2024-05-13",
+    "pricing": {
+      "prompt": "0.000005",
+      "completion": "0.000015"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o-2024-05-13/endpoints"
+    },
+    "name": "OpenAI: GPT-4o (2024-05-13)",
+    "canonical_slug": "openai/gpt-4o-2024-05-13"
+  },
+  {
+    "id": "openai/gpt-4o",
+    "pricing": {
+      "prompt": "0.0000025",
+      "completion": "0.00001"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4o/endpoints"
+    },
+    "name": "OpenAI: GPT-4o",
+    "canonical_slug": "openai/gpt-4o"
+  },
+  {
+    "id": "meta-llama/llama-3-70b-instruct",
+    "pricing": {
+      "prompt": "0.00000051",
+      "completion": "0.00000074"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3-70b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3 70B Instruct",
+    "canonical_slug": "meta-llama/llama-3-70b-instruct"
+  },
+  {
+    "id": "meta-llama/llama-3-8b-instruct",
+    "pricing": {
+      "prompt": "0.00000003",
+      "completion": "0.00000004"
+    },
+    "links": {
+      "details": "/api/v1/models/meta-llama/llama-3-8b-instruct/endpoints"
+    },
+    "name": "Meta: Llama 3 8B Instruct",
+    "canonical_slug": "meta-llama/llama-3-8b-instruct"
+  },
+  {
+    "id": "mistralai/mixtral-8x22b-instruct",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mixtral-8x22b-instruct/endpoints"
+    },
+    "name": "Mistral: Mixtral 8x22B Instruct",
+    "canonical_slug": "mistralai/mixtral-8x22b-instruct"
+  },
+  {
+    "id": "microsoft/wizardlm-2-8x22b",
+    "pricing": {
+      "prompt": "0.00000062",
+      "completion": "0.00000062"
+    },
+    "links": {
+      "details": "/api/v1/models/microsoft/wizardlm-2-8x22b/endpoints"
+    },
+    "name": "WizardLM-2 8x22B",
+    "canonical_slug": "microsoft/wizardlm-2-8x22b"
+  },
+  {
+    "id": "openai/gpt-4-turbo",
+    "pricing": {
+      "prompt": "0.00001",
+      "completion": "0.00003"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4-turbo/endpoints"
+    },
+    "name": "OpenAI: GPT-4 Turbo",
+    "canonical_slug": "openai/gpt-4-turbo"
+  },
+  {
+    "id": "anthropic/claude-3-haiku",
+    "pricing": {
+      "prompt": "0.00000025",
+      "completion": "0.00000125",
+      "input_cache_read": "0.00000003",
+      "input_cache_write": "0.0000003"
+    },
+    "links": {
+      "details": "/api/v1/models/anthropic/claude-3-haiku/endpoints"
+    },
+    "name": "Anthropic: Claude 3 Haiku",
+    "canonical_slug": "anthropic/claude-3-haiku"
+  },
+  {
+    "id": "mistralai/mistral-large",
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.000006",
+      "input_cache_read": "0.0000002"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-large/endpoints"
+    },
+    "name": "Mistral Large",
+    "canonical_slug": "mistralai/mistral-large"
+  },
+  {
+    "id": "openai/gpt-3.5-turbo-0613",
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-3.5-turbo-0613/endpoints"
+    },
+    "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+    "canonical_slug": "openai/gpt-3.5-turbo-0613"
+  },
+  {
+    "id": "openai/gpt-4-turbo-preview",
+    "pricing": {
+      "prompt": "0.00001",
+      "completion": "0.00003"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4-turbo-preview/endpoints"
+    },
+    "name": "OpenAI: GPT-4 Turbo Preview",
+    "canonical_slug": "openai/gpt-4-turbo-preview"
+  },
+  {
+    "id": "mistralai/mixtral-8x7b-instruct",
+    "pricing": {
+      "prompt": "0.00000054",
+      "completion": "0.00000054"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mixtral-8x7b-instruct/endpoints"
+    },
+    "name": "Mistral: Mixtral 8x7B Instruct",
+    "canonical_slug": "mistralai/mixtral-8x7b-instruct"
+  },
+  {
+    "id": "alpindale/goliath-120b",
+    "pricing": {
+      "prompt": "0.00000375",
+      "completion": "0.0000075"
+    },
+    "links": {
+      "details": "/api/v1/models/alpindale/goliath-120b/endpoints"
+    },
+    "name": "Goliath 120B",
+    "canonical_slug": "alpindale/goliath-120b"
+  },
+  {
+    "id": "openrouter/auto",
+    "pricing": {
+      "prompt": "-1",
+      "completion": "-1"
+    },
+    "links": {
+      "details": "/api/v1/models/openrouter/auto/endpoints"
+    },
+    "name": "Auto Router",
+    "canonical_slug": "openrouter/auto"
+  },
+  {
+    "id": "openai/gpt-4-1106-preview",
+    "pricing": {
+      "prompt": "0.00001",
+      "completion": "0.00003"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4-1106-preview/endpoints"
+    },
+    "name": "OpenAI: GPT-4 Turbo (older v1106)",
+    "canonical_slug": "openai/gpt-4-1106-preview"
+  },
+  {
+    "id": "mistralai/mistral-7b-instruct-v0.1",
+    "pricing": {
+      "prompt": "0.00000011",
+      "completion": "0.00000019"
+    },
+    "links": {
+      "details": "/api/v1/models/mistralai/mistral-7b-instruct-v0.1/endpoints"
+    },
+    "name": "Mistral: Mistral 7B Instruct v0.1",
+    "canonical_slug": "mistralai/mistral-7b-instruct-v0.1"
+  },
+  {
+    "id": "openai/gpt-3.5-turbo-instruct",
+    "pricing": {
+      "prompt": "0.0000015",
+      "completion": "0.000002"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-3.5-turbo-instruct/endpoints"
+    },
+    "name": "OpenAI: GPT-3.5 Turbo Instruct",
+    "canonical_slug": "openai/gpt-3.5-turbo-instruct"
+  },
+  {
+    "id": "openai/gpt-3.5-turbo-16k",
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000004"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-3.5-turbo-16k/endpoints"
+    },
+    "name": "OpenAI: GPT-3.5 Turbo 16k",
+    "canonical_slug": "openai/gpt-3.5-turbo-16k"
+  },
+  {
+    "id": "mancer/weaver",
+    "pricing": {
+      "prompt": "0.00000075",
+      "completion": "0.000001"
+    },
+    "links": {
+      "details": "/api/v1/models/mancer/weaver/endpoints"
+    },
+    "name": "Mancer: Weaver (alpha)",
+    "canonical_slug": "mancer/weaver"
+  },
+  {
+    "id": "undi95/remm-slerp-l2-13b",
+    "pricing": {
+      "prompt": "0.00000045",
+      "completion": "0.00000065"
+    },
+    "links": {
+      "details": "/api/v1/models/undi95/remm-slerp-l2-13b/endpoints"
+    },
+    "name": "ReMM SLERP 13B",
+    "canonical_slug": "undi95/remm-slerp-l2-13b"
+  },
+  {
+    "id": "gryphe/mythomax-l2-13b",
+    "pricing": {
+      "prompt": "0.00000006",
+      "completion": "0.00000006"
+    },
+    "links": {
+      "details": "/api/v1/models/gryphe/mythomax-l2-13b/endpoints"
+    },
+    "name": "MythoMax 13B",
+    "canonical_slug": "gryphe/mythomax-l2-13b"
+  },
+  {
+    "id": "openai/gpt-3.5-turbo",
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.0000015"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-3.5-turbo/endpoints"
+    },
+    "name": "OpenAI: GPT-3.5 Turbo",
+    "canonical_slug": "openai/gpt-3.5-turbo"
+  },
+  {
+    "id": "openai/gpt-4-0314",
+    "pricing": {
+      "prompt": "0.00003",
+      "completion": "0.00006"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4-0314/endpoints"
+    },
+    "name": "OpenAI: GPT-4 (older v0314)",
+    "canonical_slug": "openai/gpt-4-0314"
+  },
+  {
+    "id": "openai/gpt-4",
+    "pricing": {
+      "prompt": "0.00003",
+      "completion": "0.00006"
+    },
+    "links": {
+      "details": "/api/v1/models/openai/gpt-4/endpoints"
+    },
+    "name": "OpenAI: GPT-4",
+    "canonical_slug": "openai/gpt-4"
+  }
+]

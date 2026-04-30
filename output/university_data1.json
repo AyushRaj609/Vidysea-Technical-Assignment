@@ -1,0 +1,5057 @@
+[
+  {
+    "id": "usa|california|stanford|stanford university",
+    "university_key": "stanford",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "usa|california|stanford|stanford university",
+      "basic_info": {
+        "name": "Stanford University",
+        "name_original": null,
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "stanford-university",
+        "website": "https://www.stanford.edu",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Stanford",
+            "state": "California",
+            "country": "United States",
+            "continent": "North America",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "US",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "private_non_profit",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "USD",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": null,
+        "standardized_test_policy": "required",
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "STANFORD",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "stanford",
+          "source_url": "https://www.stanford.edu",
+          "scraped_at": "2026-04-25T12:51:03.107439+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Stanford University",
+            "campus_type.ownership": "private_non_profit",
+            "campus_type.delivery_mode": "on_campus",
+            "admissions.standardized_test_policy": "required"
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:51:03.107447+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "stanford.edu",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "stanford": "2026-04-25T12:51:03.107447+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "stanford.edu",
+            "tier": 1,
+            "url": "https://www.stanford.edu/programs/",
+            "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "stanford.edu",
+            "tier": 1,
+            "url": "https://www.stanford.edu/programs/",
+            "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+          },
+          "campus_type.delivery_mode": {
+            "source": "stanford.edu",
+            "tier": 1,
+            "url": "https://www.stanford.edu/programs/",
+            "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+          },
+          "admissions.standardized_test_policy": {
+            "source": "stanford.edu",
+            "tier": 1,
+            "url": "https://www.stanford.edu/programs/",
+            "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5362,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:51:03.106982+00:00",
+        "updated_at": "2026-04-25T12:51:03.107447+00:00",
+        "frequent_last_updated": "2026-04-25T12:51:03.106982+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:51:03.106982+00:00"
+      },
+      "countryCode3": "usa",
+      "nameClean": "stanford university",
+      "fp1": "usa|stanford.edu|stanford university",
+      "fp2": "usa|california|stanford|stanford university",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+          "value": "Stanford University"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+          "value": "Stanford University"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+          "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+          "value": "Stanford University"
+        },
+        {
+          "url": "https://bulletin.stanford.edu/programs",
+          "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+          "value": "Stanford University"
+        },
+        {
+          "url": "https://bulletin.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+          "value": "Stanford University"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+          "value": "private_non_profit"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+          "value": "private_non_profit"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+          "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+          "value": "private_non_profit"
+        },
+        {
+          "url": "https://bulletin.stanford.edu/programs",
+          "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+          "value": "private_non_profit"
+        },
+        {
+          "url": "https://bulletin.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+          "value": "private_non_profit"
+        }
+      ],
+      "campus_type.delivery_mode": [
+        {
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+          "value": "on_campus"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+          "value": "on_campus"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+          "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+          "value": "on_campus"
+        },
+        {
+          "url": "https://bulletin.stanford.edu/programs",
+          "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+          "value": "on_campus"
+        },
+        {
+          "url": "https://bulletin.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+          "value": "on_campus"
+        }
+      ],
+      "admissions.standardized_test_policy": [
+        {
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+          "value": "required"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+          "value": "required"
+        },
+        {
+          "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+          "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+          "value": "required"
+        },
+        {
+          "url": "https://bulletin.stanford.edu/programs",
+          "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+          "value": "required"
+        },
+        {
+          "url": "https://bulletin.stanford.edu",
+          "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+          "value": "required"
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "stanford",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 4,
+      "completeness_score": 0.5362,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.tuition_currency",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.available_intakes",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121400000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-next-80b-a3b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ],
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7929, Requested 1342. Please try again in 9.532499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5362,
+    "updated_at": "2026-04-25T12:51:03.115722+00:00"
+  },
+  {
+    "id": "gbr|england|oxford|university of oxford",
+    "university_key": "oxford",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "gbr|england|oxford|university of oxford",
+      "basic_info": {
+        "name": "University of Oxford",
+        "name_original": null,
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "university-of-oxford",
+        "website": "https://www.ox.ac.uk",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Oxford",
+            "state": "England",
+            "country": "United Kingdom",
+            "continent": "Europe",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "GB",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "GBP",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": null,
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "OXFORD",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "oxford",
+          "source_url": "https://www.ox.ac.uk",
+          "scraped_at": "2026-04-25T12:51:14.009668+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "University of Oxford",
+            "campus_type.ownership": "public",
+            "financials.tuition_currency": "GBP",
+            "status": "active"
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:51:14.009676+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "ac.uk",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "oxford": "2026-04-25T12:51:14.009676+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "ox.ac.uk",
+            "tier": 1,
+            "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+            "scraped_at": "2026-04-25T12:49:00.983025+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "ox.ac.uk",
+            "tier": 1,
+            "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+            "scraped_at": "2026-04-25T12:49:00.983025+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "ox.ac.uk",
+            "tier": 1,
+            "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+            "scraped_at": "2026-04-25T12:49:00.983025+00:00"
+          },
+          "status": {
+            "source": "ox.ac.uk",
+            "tier": 1,
+            "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+            "scraped_at": "2026-04-25T12:49:00.983025+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5072,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:51:14.009156+00:00",
+        "updated_at": "2026-04-25T12:51:14.009676+00:00",
+        "frequent_last_updated": "2026-04-25T12:51:14.009156+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:51:14.009156+00:00"
+      },
+      "countryCode3": "gbr",
+      "nameClean": "university of oxford",
+      "fp1": "gbr|ac.uk|university of oxford",
+      "fp2": "gbr|england|oxford|university of oxford",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.983025+00:00",
+          "value": "University of Oxford"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.988028+00:00",
+          "value": "University of Oxford"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.991293+00:00",
+          "value": "University of Oxford"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.995809+00:00",
+          "value": "University of Oxford"
+        },
+        {
+          "url": "https://www.graduate.ox.ac.uk/courses",
+          "scraped_at": "2026-04-25T12:49:02.242135+00:00",
+          "value": "University of Oxford"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.983025+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.988028+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.991293+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.995809+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.graduate.ox.ac.uk/courses",
+          "scraped_at": "2026-04-25T12:49:02.242135+00:00",
+          "value": "public"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.983025+00:00",
+          "value": "GBP"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.988028+00:00",
+          "value": "GBP"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.991293+00:00",
+          "value": "GBP"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.995809+00:00",
+          "value": "GBP"
+        },
+        {
+          "url": "https://www.graduate.ox.ac.uk/courses",
+          "scraped_at": "2026-04-25T12:49:02.242135+00:00",
+          "value": "GBP"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.983025+00:00",
+          "value": "active"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+          "scraped_at": "2026-04-25T12:49:00.988028+00:00",
+          "value": "active"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.991293+00:00",
+          "value": "active"
+        },
+        {
+          "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+          "scraped_at": "2026-04-25T12:49:00.995809+00:00",
+          "value": "active"
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "oxford",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 4,
+      "completeness_score": 0.5072,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.available_intakes",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'cognitivecomputations/dolphin-mistral-24b-venice-edition:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-next-80b-a3b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121460000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121460000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5072,
+    "updated_at": "2026-04-25T12:51:14.011660+00:00"
+  },
+  {
+    "id": "usa|massachusetts|cambridge|massachusetts institute of technology",
+    "university_key": "mit",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "usa|massachusetts|cambridge|massachusetts institute of technology",
+      "basic_info": {
+        "name": "Massachusetts Institute of Technology",
+        "name_original": null,
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "massachusetts-institute-of-technology",
+        "website": "https://www.mit.edu",
+        "email": null,
+        "phone": null,
+        "description": "The world knows MIT for its pioneering research and innovative graduates. But from the very beginning, MIT has also offered a distinctive form of education, deeply informed by science and technology and founded on hands‑on research, real‑world problem solving, and a commitment to \"learning by doing.\" These principles inspire our teaching in every realm, from engineering, computing, architecture, and management to the natural and social sciences, the humanities, and the arts. We seek to lead in the responsible and ethical evolution of technologies that transform society.",
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Cambridge",
+            "state": "Massachusetts",
+            "country": "United States",
+            "continent": "North America",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "US",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "private_non_profit",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "USD",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "summer"
+        ],
+        "standardized_test_policy": "required",
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "MIT",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "mit",
+          "source_url": "https://www.mit.edu",
+          "scraped_at": "2026-04-25T12:51:24.655569+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Massachusetts Institute of Technology",
+            "admissions.available_intakes": [
+              "summer"
+            ],
+            "campus_type.ownership": "private_non_profit",
+            "admissions.standardized_test_policy": "required",
+            "basic_info.description": "The world knows MIT for its pioneering research and innovative graduates. But from the very beginning, MIT has also offered a distinctive form of education, deeply informed by science and technology and founded on hands‑on research, real‑world problem solving, and a commitment to \"learning by doing.\" These principles inspire our teaching in every realm, from engineering, computing, architecture, and management to the natural and social sciences, the humanities, and the arts. We seek to lead in the responsible and ethical evolution of technologies that transform society."
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:51:24.655576+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "mit.edu",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "mit": "2026-04-25T12:51:24.655576+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "catalog.mit.edu",
+            "tier": 1,
+            "url": "https://catalog.mit.edu",
+            "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "catalog.mit.edu",
+            "tier": 1,
+            "url": "https://catalog.mit.edu",
+            "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "catalog.mit.edu",
+            "tier": 1,
+            "url": "https://catalog.mit.edu",
+            "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+          },
+          "admissions.standardized_test_policy": {
+            "source": "catalog.mit.edu",
+            "tier": 1,
+            "url": "https://catalog.mit.edu",
+            "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+          },
+          "basic_info.description": {
+            "source": "llm:none",
+            "tier": 5,
+            "url": "llm://none/mit",
+            "scraped_at": "2026-04-25T12:51:24.655202+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5942,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:51:24.655341+00:00",
+        "updated_at": "2026-04-25T12:51:24.655576+00:00",
+        "frequent_last_updated": "2026-04-25T12:51:24.655341+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:51:24.655341+00:00"
+      },
+      "countryCode3": "usa",
+      "nameClean": "massachusetts institute of technology",
+      "fp1": "usa|mit.edu|massachusetts institute of technology",
+      "fp2": "usa|massachusetts|cambridge|massachusetts institute of technology",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://catalog.mit.edu",
+          "scraped_at": "2026-04-25T12:49:03.054497+00:00",
+          "value": "Massachusetts Institute of Technology"
+        },
+        {
+          "url": "https://catalog.mit.edu/schools/",
+          "scraped_at": "2026-04-25T12:49:03.864561+00:00",
+          "value": "Massachusetts Institute of Technology"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://catalog.mit.edu",
+          "scraped_at": "2026-04-25T12:49:03.054497+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://catalog.mit.edu/schools/",
+          "scraped_at": "2026-04-25T12:49:03.864561+00:00",
+          "value": [
+            "summer"
+          ]
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://catalog.mit.edu",
+          "scraped_at": "2026-04-25T12:49:03.054497+00:00",
+          "value": "private_non_profit"
+        },
+        {
+          "url": "https://catalog.mit.edu/schools/",
+          "scraped_at": "2026-04-25T12:49:03.864561+00:00",
+          "value": "private_non_profit"
+        }
+      ],
+      "admissions.standardized_test_policy": [
+        {
+          "url": "https://catalog.mit.edu",
+          "scraped_at": "2026-04-25T12:49:03.054497+00:00",
+          "value": "required"
+        },
+        {
+          "url": "https://catalog.mit.edu/schools/",
+          "scraped_at": "2026-04-25T12:49:03.864561+00:00",
+          "value": "required"
+        }
+      ],
+      "basic_info.description": [
+        {
+          "url": "llm://none/mit",
+          "scraped_at": "2026-04-25T12:51:24.655202+00:00",
+          "value": "The world knows MIT for its pioneering research and innovative graduates. But from the very beginning, MIT has also offered a distinctive form of education, deeply informed by science and technology and founded on hands‑on research, real‑world problem solving, and a commitment to \"learning by doing.\" These principles inspire our teaching in every realm, from engineering, computing, architecture, and management to the natural and social sciences, the humanities, and the arts. We seek to lead in the responsible and ethical evolution of technologies that transform society."
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "mit",
+      "documents_crawled": 2,
+      "documents_extracted": 2,
+      "evidence_fields": 5,
+      "completeness_score": 0.5942,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovered_fields": 1,
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.tuition_currency",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 1,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'cognitivecomputations/dolphin-mistral-24b-venice-edition:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5942,
+    "updated_at": "2026-04-25T12:51:24.657532+00:00"
+  },
+  {
+    "id": "sgp|central region|singapore|national university of singapore",
+    "university_key": "nus",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "sgp|central region|singapore|national university of singapore",
+      "basic_info": {
+        "name": "National University of Singapore",
+        "name_original": null,
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "national-university-of-singapore",
+        "website": "https://www.nus.edu.sg",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Singapore",
+            "state": "Central Region",
+            "country": "Singapore",
+            "continent": "Asia",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "SG",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "SGD",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": null,
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "NUS",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "nus",
+          "source_url": "https://www.nus.edu.sg",
+          "scraped_at": "2026-04-25T12:53:57.013949+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "National University of Singapore",
+            "campus_type.ownership": "public",
+            "financials.tuition_currency": "SGD",
+            "status": "active"
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:53:57.013955+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "edu.sg",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "nus": "2026-04-25T12:53:57.013955+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "nus.edu.sg",
+            "tier": 1,
+            "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+            "scraped_at": "2026-04-25T12:51:35.499874+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "nus.edu.sg",
+            "tier": 1,
+            "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+            "scraped_at": "2026-04-25T12:51:35.499874+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "nus.edu.sg",
+            "tier": 1,
+            "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+            "scraped_at": "2026-04-25T12:51:35.499874+00:00"
+          },
+          "status": {
+            "source": "nus.edu.sg",
+            "tier": 1,
+            "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+            "scraped_at": "2026-04-25T12:51:35.499874+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5072,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:53:57.013666+00:00",
+        "updated_at": "2026-04-25T12:53:57.013955+00:00",
+        "frequent_last_updated": "2026-04-25T12:53:57.013666+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:53:57.013666+00:00"
+      },
+      "countryCode3": "sgp",
+      "nameClean": "national university of singapore",
+      "fp1": "sgp|edu.sg|national university of singapore",
+      "fp2": "sgp|central region|singapore|national university of singapore",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+          "scraped_at": "2026-04-25T12:51:35.499874+00:00",
+          "value": "National University of Singapore"
+        },
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate",
+          "scraped_at": "2026-04-25T12:51:35.507011+00:00",
+          "value": "National University of Singapore"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.508365+00:00",
+          "value": "National University of Singapore"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.509381+00:00",
+          "value": "National University of Singapore"
+        },
+        {
+          "url": "https://nusbulletin.nus.edu.sg",
+          "scraped_at": "2026-04-25T12:51:35.631282+00:00",
+          "value": "National University of Singapore"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+          "scraped_at": "2026-04-25T12:51:35.499874+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate",
+          "scraped_at": "2026-04-25T12:51:35.507011+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.508365+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.509381+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://nusbulletin.nus.edu.sg",
+          "scraped_at": "2026-04-25T12:51:35.631282+00:00",
+          "value": "public"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+          "scraped_at": "2026-04-25T12:51:35.499874+00:00",
+          "value": "SGD"
+        },
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate",
+          "scraped_at": "2026-04-25T12:51:35.507011+00:00",
+          "value": "SGD"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.508365+00:00",
+          "value": "SGD"
+        },
+        {
+          "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+          "scraped_at": "2026-04-25T12:51:35.509381+00:00",
+          "value": "SGD"
+        },
+        {
+          "url": "https://nusbulletin.nus.edu.sg",
+          "scraped_at": "2026-04-25T12:51:35.631282+00:00",
+          "value": "SGD"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+          "scraped_at": "2026-04-25T12:51:35.499874+00:00",
+          "value": "active"
+        },
+        {
+          "url": "https://www.nus.edu.sg/admissions/graduate",
+          "scraped_at": "2026-04-25T12:51:35.507011+00:00",
+          "value": "active"
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "nus",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 4,
+      "completeness_score": 0.5072,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.available_intakes",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121580000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777161600000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5072,
+    "updated_at": "2026-04-25T12:53:57.016014+00:00"
+  },
+  {
+    "id": "jpn|tokyo|shinjuku|waseda university",
+    "university_key": "waseda",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "jpn|tokyo|shinjuku|waseda university",
+      "basic_info": {
+        "name": "Waseda University",
+        "name_original": "早稲田大学",
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "waseda-university",
+        "website": "https://www.waseda.jp",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "ja",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Shinjuku",
+            "state": "Tokyo",
+            "country": "Japan",
+            "continent": "Asia",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "JP",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": null,
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "JPY",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "fall",
+          "spring",
+          "summer",
+          "winter"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "WASEDA",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "waseda",
+          "source_url": "https://www.waseda.jp",
+          "scraped_at": "2026-04-25T12:54:28.328341+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Waseda University",
+            "admissions.available_intakes": [
+              "fall",
+              "spring",
+              "summer",
+              "winter"
+            ],
+            "basic_info.name_original": "早稲田大学",
+            "original_language": "ja",
+            "translated": true,
+            "financials.tuition_currency": "JPY"
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:54:28.328350+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "waseda.jp",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "waseda": "2026-04-25T12:54:28.328350+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          },
+          "basic_info.name_original": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          },
+          "original_language": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          },
+          "translated": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "waseda.jp",
+            "tier": 1,
+            "url": "https://www.waseda.jp/top/en/academics/programs",
+            "scraped_at": "2026-04-25T12:51:39.419619+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "ja",
+      "translated": true,
+      "data_completeness_score": 0.5217,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:54:28.328013+00:00",
+        "updated_at": "2026-04-25T12:54:28.328350+00:00",
+        "frequent_last_updated": "2026-04-25T12:54:28.328013+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:54:28.328013+00:00"
+      },
+      "countryCode3": "jpn",
+      "nameClean": "waseda university",
+      "fp1": "jpn|waseda.jp|waseda university",
+      "fp2": "jpn|tokyo|shinjuku|waseda university",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": "Waseda University"
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": "Waseda University"
+        },
+        {
+          "url": "https://www.waseda.jp/top/academics",
+          "scraped_at": "2026-04-25T12:51:39.648997+00:00",
+          "value": "Waseda University"
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": "Waseda University"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": [
+            "fall"
+          ]
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": [
+            "fall"
+          ]
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": [
+            "fall",
+            "spring",
+            "summer",
+            "winter"
+          ]
+        }
+      ],
+      "basic_info.name_original": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": "早稲田大学"
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": "早稲田大学"
+        },
+        {
+          "url": "https://www.waseda.jp/top/academics",
+          "scraped_at": "2026-04-25T12:51:39.648997+00:00",
+          "value": "早稲田大学"
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": "早稲田大学"
+        }
+      ],
+      "original_language": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": "ja"
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": "ja"
+        },
+        {
+          "url": "https://www.waseda.jp/top/academics",
+          "scraped_at": "2026-04-25T12:51:39.648997+00:00",
+          "value": "ja"
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": "ja"
+        }
+      ],
+      "translated": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.waseda.jp/top/academics",
+          "scraped_at": "2026-04-25T12:51:39.648997+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": true
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.419619+00:00",
+          "value": "JPY"
+        },
+        {
+          "url": "https://www.waseda.jp/top/en/academics/programs",
+          "scraped_at": "2026-04-25T12:51:39.574485+00:00",
+          "value": "JPY"
+        },
+        {
+          "url": "https://www.waseda.jp/top/academics",
+          "scraped_at": "2026-04-25T12:51:39.648997+00:00",
+          "value": "JPY"
+        },
+        {
+          "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+          "scraped_at": "2026-04-25T12:51:43.641988+00:00",
+          "value": "JPY"
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "waseda",
+      "documents_crawled": 4,
+      "documents_extracted": 4,
+      "evidence_fields": 6,
+      "completeness_score": 0.5217,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "campus_type.ownership",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777161600000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "'NoneType' object is not subscriptable"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121640000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121700000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5217,
+    "updated_at": "2026-04-25T12:54:28.330962+00:00"
+  },
+  {
+    "id": "deu|bavaria|munich|technical university of munich",
+    "university_key": "tum",
+    "run_id": "extract_20260425_121956",
+    "record": {
+      "_id": "deu|bavaria|munich|technical university of munich",
+      "basic_info": {
+        "name": "Technical University of Munich",
+        "name_original": "Technische Universität München",
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "technical-university-of-munich",
+        "website": "https://www.tum.de",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "de",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Munich",
+            "state": "Bavaria",
+            "country": "Germany",
+            "continent": "Europe",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "DE",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "EUR",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "summer",
+          "winter"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "TUM",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "tum",
+          "source_url": "https://www.tum.de",
+          "scraped_at": "2026-04-25T12:31:24.664201+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_121956",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Technical University of Munich",
+            "basic_info.name_original": "Technische Universität München",
+            "campus_type.ownership": "public",
+            "financials.tuition_currency": "EUR",
+            "admissions.available_intakes": [
+              "summer",
+              "winter"
+            ]
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:31:24.664209+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "tum.de",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "tum": "2026-04-25T12:31:24.664209+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "tum",
+            "tier": 1
+          },
+          "basic_info.name_original": {
+            "source": "tum",
+            "tier": 1
+          },
+          "campus_type.ownership": {
+            "source": "tum",
+            "tier": 1
+          },
+          "financials.tuition_currency": {
+            "source": "tum",
+            "tier": 1
+          },
+          "admissions.available_intakes": {
+            "source": "tum",
+            "tier": 1
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "de",
+      "translated": true,
+      "data_completeness_score": 0.5507,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:31:24.663977+00:00",
+        "updated_at": "2026-04-25T12:31:24.664209+00:00",
+        "frequent_last_updated": "2026-04-25T12:31:24.663977+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:31:24.663977+00:00"
+      },
+      "countryCode3": "deu",
+      "nameClean": "technical university of munich",
+      "fp1": "deu|tum.de|technical university of munich",
+      "fp2": "deu|bavaria|munich|technical university of munich",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+          "value": "Technical University of Munich"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+          "value": "Technical University of Munich"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+          "value": "Technical University of Munich"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+          "value": "Technical University of Munich"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/degree-programs",
+          "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+          "value": "Technical University of Munich"
+        }
+      ],
+      "basic_info.name_original": [
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+          "value": "Technische Universität München"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+          "value": "Technische Universität München"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+          "value": "Technische Universität München"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+          "value": "Technische Universität München"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/degree-programs",
+          "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+          "value": "Technische Universität München"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/degree-programs",
+          "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+          "value": "public"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+          "value": "EUR"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+          "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+          "value": "EUR"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+          "value": "EUR"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+          "value": "EUR"
+        },
+        {
+          "url": "https://www.tum.de/en/studies/degree-programs",
+          "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+          "value": "EUR"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+          "value": [
+            "fall",
+            "spring",
+            "summer",
+            "winter"
+          ]
+        },
+        {
+          "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+          "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+          "value": [
+            "fall",
+            "spring",
+            "summer",
+            "winter"
+          ]
+        },
+        {
+          "url": "https://www.tum.de/en/studies/degree-programs",
+          "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+          "value": [
+            "summer",
+            "winter"
+          ]
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "tum",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 5,
+      "completeness_score": 0.5507,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'cognitivecomputations/dolphin-mistral-24b-venice-edition:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "'NoneType' object is not subscriptable"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777120200000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777120320000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ],
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7279, Requested 2642. Please try again in 14.4075s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5507,
+    "updated_at": "2026-04-25T12:31:24.666921+00:00"
+  },
+  {
+    "id": "ind|maharashtra|mumbai|indian institute of technology bombay",
+    "university_key": "iitb",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "ind|maharashtra|mumbai|indian institute of technology bombay",
+      "basic_info": {
+        "name": "Indian Institute of Technology Bombay",
+        "name_original": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई",
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "indian-institute-of-technology-bombay",
+        "website": "https://www.iitb.ac.in",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India",
+            "continent": "Asia",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "IN",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "INR",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": true,
+        "available_intakes": [
+          "spring"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "IITB",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "iitb",
+          "source_url": "https://www.iitb.ac.in",
+          "scraped_at": "2026-04-25T12:57:03.592327+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Indian Institute of Technology Bombay",
+            "basic_info.name_original": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई",
+            "campus_type.ownership": "public",
+            "institution_type": "institute_national_importance",
+            "financials.tuition_currency": "INR",
+            "admissions.available_intakes": [
+              "spring"
+            ],
+            "admissions.program_dates_independent": true
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:57:03.592334+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "ac.in",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "iitb": "2026-04-25T12:57:03.592334+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/newacadhome/",
+            "scraped_at": "2026-04-25T12:54:08.503783+00:00"
+          },
+          "basic_info.name_original": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/newacadhome/",
+            "scraped_at": "2026-04-25T12:54:08.503783+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/newacadhome/",
+            "scraped_at": "2026-04-25T12:54:08.503783+00:00"
+          },
+          "institution_type": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/newacadhome/",
+            "scraped_at": "2026-04-25T12:54:08.503783+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/newacadhome/",
+            "scraped_at": "2026-04-25T12:54:08.503783+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+            "scraped_at": "2026-04-25T12:54:17.378588+00:00"
+          },
+          "admissions.program_dates_independent": {
+            "source": "iitb.ac.in",
+            "tier": 1,
+            "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+            "scraped_at": "2026-04-25T12:54:17.378588+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5507,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:57:03.591901+00:00",
+        "updated_at": "2026-04-25T12:57:03.592334+00:00",
+        "frequent_last_updated": "2026-04-25T12:57:03.591901+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:57:03.591901+00:00"
+      },
+      "countryCode3": "ind",
+      "nameClean": "indian institute of technology bombay",
+      "fp1": "ind|ac.in|indian institute of technology bombay",
+      "fp2": "ind|maharashtra|mumbai|indian institute of technology bombay",
+      "oldIds": [],
+      "institution_type": "institute_national_importance",
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503783+00:00",
+          "value": "Indian Institute of Technology Bombay"
+        },
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503998+00:00",
+          "value": "Indian Institute of Technology Bombay"
+        },
+        {
+          "url": "https://www.iitb.ac.in/admissions/",
+          "scraped_at": "2026-04-25T12:54:08.963217+00:00",
+          "value": "Indian Institute of Technology Bombay"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": "Indian Institute of Technology Bombay"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": "Indian Institute of Technology Bombay"
+        }
+      ],
+      "basic_info.name_original": [
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503783+00:00",
+          "value": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई"
+        },
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503998+00:00",
+          "value": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई"
+        },
+        {
+          "url": "https://www.iitb.ac.in/admissions/",
+          "scraped_at": "2026-04-25T12:54:08.963217+00:00",
+          "value": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": "भारतीय प्रौद्योगिकी संस्थान, मुम्बई"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503783+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503998+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.iitb.ac.in/admissions/",
+          "scraped_at": "2026-04-25T12:54:08.963217+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": "public"
+        }
+      ],
+      "institution_type": [
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503783+00:00",
+          "value": "institute_national_importance"
+        },
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503998+00:00",
+          "value": "institute_national_importance"
+        },
+        {
+          "url": "https://www.iitb.ac.in/admissions/",
+          "scraped_at": "2026-04-25T12:54:08.963217+00:00",
+          "value": "institute_national_importance"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": "institute_national_importance"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": "institute_national_importance"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503783+00:00",
+          "value": "INR"
+        },
+        {
+          "url": "https://www.iitb.ac.in/newacadhome/",
+          "scraped_at": "2026-04-25T12:54:08.503998+00:00",
+          "value": "INR"
+        },
+        {
+          "url": "https://www.iitb.ac.in/admissions/",
+          "scraped_at": "2026-04-25T12:54:08.963217+00:00",
+          "value": "INR"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": "INR"
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": "INR"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": [
+            "spring"
+          ]
+        }
+      ],
+      "admissions.program_dates_independent": [
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-03/RRS_Final_23_8_2024.pdf",
+          "scraped_at": "2026-04-25T12:54:17.378588+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.iitb.ac.in/sites/www.iitb.ac.in/files/2025-11/campusCodeOfConduct.pdf",
+          "scraped_at": "2026-04-25T12:54:26.261005+00:00",
+          "value": true
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "iitb",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 7,
+      "completeness_score": 0.5507,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121700000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121820000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ],
+        "ollama_error": "Connection error.",
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198351, Requested 2548. Please try again in 6m28.368s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5507,
+    "updated_at": "2026-04-25T12:57:03.594309+00:00"
+  },
+  {
+    "id": "idn|special region of yogyakarta|yogyakarta|universitas gadjah mada",
+    "university_key": "ugm",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "idn|special region of yogyakarta|yogyakarta|universitas gadjah mada",
+      "basic_info": {
+        "name": "Universitas Gadjah Mada",
+        "name_original": "Universitas Gadjah Mada",
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "universitas-gadjah-mada",
+        "website": "https://ugm.ac.id",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "id",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Yogyakarta",
+            "state": "Special Region of Yogyakarta",
+            "country": "Indonesia",
+            "continent": "Asia",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "ID",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": null,
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "IDR",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "summer"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "UGM",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "ugm",
+          "source_url": "https://ugm.ac.id",
+          "scraped_at": "2026-04-25T12:57:56.870776+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "Universitas Gadjah Mada",
+            "basic_info.name_original": "Universitas Gadjah Mada",
+            "original_language": "id",
+            "translated": true,
+            "financials.tuition_currency": "IDR",
+            "admissions.available_intakes": [
+              "summer"
+            ]
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:57:56.870787+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "ac.id",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "ugm": "2026-04-25T12:57:56.870787+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/en/prodi/",
+            "scraped_at": "2026-04-25T12:54:40.916513+00:00"
+          },
+          "basic_info.name_original": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/en/prodi/",
+            "scraped_at": "2026-04-25T12:54:40.916513+00:00"
+          },
+          "original_language": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/en/prodi/",
+            "scraped_at": "2026-04-25T12:54:40.916513+00:00"
+          },
+          "translated": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/en/prodi/",
+            "scraped_at": "2026-04-25T12:54:40.916513+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/en/prodi/",
+            "scraped_at": "2026-04-25T12:54:40.916513+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "ugm.ac.id",
+            "tier": 1,
+            "url": "https://ugm.ac.id/id/prodi/",
+            "scraped_at": "2026-04-25T12:54:41.524127+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "id",
+      "translated": true,
+      "data_completeness_score": 0.5217,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:57:56.870194+00:00",
+        "updated_at": "2026-04-25T12:57:56.870787+00:00",
+        "frequent_last_updated": "2026-04-25T12:57:56.870194+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:57:56.870194+00:00"
+      },
+      "countryCode3": "idn",
+      "nameClean": "universitas gadjah mada",
+      "fp1": "idn|ac.id|universitas gadjah mada",
+      "fp2": "idn|special region of yogyakarta|yogyakarta|universitas gadjah mada",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/en/study/",
+          "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+          "value": "Universitas Gadjah Mada"
+        }
+      ],
+      "basic_info.name_original": [
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": "Universitas Gadjah Mada"
+        },
+        {
+          "url": "https://ugm.ac.id/en/study/",
+          "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+          "value": "Universitas Gadjah Mada"
+        }
+      ],
+      "original_language": [
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+          "value": "id"
+        },
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+          "value": "id"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": "id"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": "id"
+        },
+        {
+          "url": "https://ugm.ac.id/en/study/",
+          "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+          "value": "id"
+        }
+      ],
+      "translated": [
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+          "value": true
+        },
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+          "value": true
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": true
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": true
+        },
+        {
+          "url": "https://ugm.ac.id/en/study/",
+          "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+          "value": true
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+          "value": "IDR"
+        },
+        {
+          "url": "https://ugm.ac.id/en/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+          "value": "IDR"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": "IDR"
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": "IDR"
+        },
+        {
+          "url": "https://ugm.ac.id/en/study/",
+          "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+          "value": "IDR"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://ugm.ac.id/id/prodi/",
+          "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+          "value": [
+            "summer"
+          ]
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "ugm",
+      "documents_crawled": 5,
+      "documents_extracted": 5,
+      "evidence_fields": 6,
+      "completeness_score": 0.5217,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "campus_type.ownership",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'cognitivecomputations/dolphin-mistral-24b-venice-edition:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ],
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199548, Requested 1390. Please try again in 6m45.215999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5217,
+    "updated_at": "2026-04-25T12:57:56.873659+00:00"
+  },
+  {
+    "id": "isl|northeastern region|akureyri|university of akureyri",
+    "university_key": "akureyri",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "isl|northeastern region|akureyri|university of akureyri",
+      "basic_info": {
+        "name": "University of Akureyri",
+        "name_original": "Háskólinn á Akureyri",
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "university-of-akureyri",
+        "website": "https://www.unak.is",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "is",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Akureyri",
+            "state": "Northeastern Region",
+            "country": "Iceland",
+            "continent": "Europe",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "IS",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "ISK",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": null,
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "fall"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "AKUREYRI",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "akureyri",
+          "source_url": "https://www.unak.is",
+          "scraped_at": "2026-04-25T12:59:07.713630+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "University of Akureyri",
+            "basic_info.name_original": "Háskólinn á Akureyri",
+            "campus_type.ownership": "public",
+            "financials.tuition_currency": "ISK",
+            "original_language": "is",
+            "dedup_meta.manual_review_flag": true,
+            "dedup_meta.confidence_score": 0.35,
+            "admissions.available_intakes": [
+              "fall"
+            ]
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:59:07.713637+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "unak.is",
+        "merge_history": [],
+        "confidence_score": 0.24999999999999997,
+        "manual_review_flag": true,
+        "last_seen_at": {
+          "akureyri": "2026-04-25T12:59:07.713637+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "basic_info.name_original": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "original_language": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "dedup_meta.manual_review_flag": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "dedup_meta.confidence_score": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "unak.is",
+            "tier": 1,
+            "url": "https://www.unak.is/english",
+            "scraped_at": "2026-04-25T12:57:16.697267+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "is",
+      "translated": true,
+      "data_completeness_score": 0.5507,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:59:07.713201+00:00",
+        "updated_at": "2026-04-25T12:59:07.713637+00:00",
+        "frequent_last_updated": "2026-04-25T12:59:07.713201+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:59:07.713201+00:00"
+      },
+      "countryCode3": "isl",
+      "nameClean": "university of akureyri",
+      "fp1": "isl|unak.is|university of akureyri",
+      "fp2": "isl|northeastern region|akureyri|university of akureyri",
+      "oldIds": [],
+      "_qa_issues": [
+        "HIGH_HALLUCINATION_RISK: manual review required"
+      ]
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": "University of Akureyri"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": "University of Akureyri"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": "University of Akureyri"
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": "University of Akureyri"
+        }
+      ],
+      "basic_info.name_original": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": "Háskólinn á Akureyri"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": "Háskólinn á Akureyri"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": "Háskólinn á Akureyri"
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": "Háskólinn á Akureyri"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": "public"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": "ISK"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": "ISK"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": "ISK"
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": "ISK"
+        }
+      ],
+      "original_language": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": "is"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": "is"
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": "is"
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": "is"
+        }
+      ],
+      "dedup_meta.manual_review_flag": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": true
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": true
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": true
+        }
+      ],
+      "dedup_meta.confidence_score": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": 0.35
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.847092+00:00",
+          "value": 0.35
+        },
+        {
+          "url": "https://www.unak.is/english/studies/",
+          "scraped_at": "2026-04-25T12:57:16.887825+00:00",
+          "value": 0.35
+        },
+        {
+          "url": "https://ugla.unak.is",
+          "scraped_at": "2026-04-25T12:57:17.313004+00:00",
+          "value": 0.35
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://www.unak.is/english",
+          "scraped_at": "2026-04-25T12:57:16.697267+00:00",
+          "value": [
+            "fall"
+          ]
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "akureyri",
+      "documents_crawled": 4,
+      "documents_extracted": 4,
+      "evidence_fields": 8,
+      "completeness_score": 0.5507,
+      "confidence_score": 0.24999999999999997,
+      "manual_review_flag": true,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.application_deadline",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199383, Requested 1256. Please try again in 4m36.048s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777161600000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121940000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121940000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'cognitivecomputations/dolphin-mistral-24b-venice-edition:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5507,
+    "updated_at": "2026-04-25T12:59:07.715983+00:00"
+  },
+  {
+    "id": "zaf|western cape|cape town|university of cape town",
+    "university_key": "uct",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "zaf|western cape|cape town|university of cape town",
+      "basic_info": {
+        "name": "University of Cape Town",
+        "name_original": null,
+        "name_normalized": null,
+        "institution_type": "university",
+        "slug": "university-of-cape-town",
+        "website": "https://www.uct.ac.za",
+        "email": null,
+        "phone": null,
+        "description": null,
+        "affiliated_university": null,
+        "medium_of_instruction": "en",
+        "logo_url": null,
+        "university_aliases": [],
+        "university_vector_context": null,
+        "location": [
+          {
+            "address": null,
+            "city": "Cape Town",
+            "state": "Western Cape",
+            "country": "South Africa",
+            "continent": "Africa",
+            "zip": null,
+            "geonames_id": null,
+            "country_id": "ZA",
+            "state_id": null,
+            "city_id": null,
+            "country_vector_context": null,
+            "country_aliasing_vector": []
+          }
+        ]
+      },
+      "campus_type": {
+        "ownership": "public",
+        "delivery_mode": "on_campus"
+      },
+      "financials": {
+        "tuition_domestic": null,
+        "tuition_international": null,
+        "tuition_currency": "ZAR",
+        "tuition_domestic_usd": null,
+        "tuition_international_usd": null,
+        "room_and_board": null,
+        "net_price": null,
+        "financial_aid_pct": null
+      },
+      "admissions_stats": {
+        "sat_25th_percentile": null,
+        "sat_75th_percentile": null,
+        "act_25th_percentile": null,
+        "act_75th_percentile": null
+      },
+      "status": "active",
+      "accreditation": [],
+      "academics": {
+        "student_faculty_ratio": null,
+        "programmes": [],
+        "all_programmes_list": {
+          "bachelors": [],
+          "masters": [],
+          "phd": [],
+          "diploma": [],
+          "certificate": [],
+          "culinary_skills": [],
+          "other": []
+        }
+      },
+      "admissions": {
+        "acceptance_rate": null,
+        "international_acceptance_rate": null,
+        "admission_type": null,
+        "application_deadline": "31 July 2026",
+        "application_opening_date": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "program_dates_independent": false,
+        "available_intakes": [
+          "summer"
+        ],
+        "standardized_test_policy": null,
+        "international_students": {
+          "visa_required": null,
+          "visa_type": null,
+          "language_test_required": null,
+          "language_test_waiver_conditions": null,
+          "qualifying_test_waiver": null,
+          "application_fee": null,
+          "application_fee_currency": null,
+          "application_fee_usd": null,
+          "general_eligibility": null,
+          "other_conditions": null,
+          "standardized_test_policy": null,
+          "special_quota_countries": {}
+        }
+      },
+      "outcomes": {
+        "graduation_rate": null,
+        "continuation_rate": null,
+        "employment_rate": null,
+        "student_satisfaction": null,
+        "median_earnings_after_3_years": null,
+        "median_earnings_after_5_years": null,
+        "median_earnings_after_6_years": null,
+        "median_earnings_after_6_years_currency": null,
+        "median_earnings_after_6_years_usd": null,
+        "avg_salary": null,
+        "avg_salary_currency": null,
+        "avg_salary_usd": null,
+        "placement_percentage": null
+      },
+      "student_life": {
+        "semesters": {
+          "summer_start_date": null,
+          "winter_start_date": null
+        },
+        "enrollment": {
+          "undergraduate_students": null,
+          "postgraduate_students": null,
+          "phd_students": null,
+          "vocational_students": null,
+          "total_students": null,
+          "full_time_undergrads": null,
+          "part_time_undergrads": null
+        }
+      },
+      "additional_fields": {
+        "living_costs": {
+          "average_per_year": null,
+          "average_per_year_currency": null,
+          "average_per_year_usd": null,
+          "on_campus_accommodation": null,
+          "on_campus_accommodation_currency": null,
+          "on_campus_accommodation_usd": null,
+          "off_campus_support": null
+        },
+        "rankings": {
+          "qs_world": null,
+          "qs_world_year": null,
+          "qs_world_date": null,
+          "times": null,
+          "times_year": null,
+          "times_date": null,
+          "nirf": null,
+          "nirf_date": null,
+          "other_rankings": null,
+          "other_rankings_rank": null,
+          "other_rankings_year": null
+        },
+        "age_limit": null,
+        "campus_size": null,
+        "industry_tieups": null,
+        "international_student_ratio": null,
+        "internship": null,
+        "on_campus_jobs": null,
+        "post_study_work": null,
+        "scholarship_details": null,
+        "work_while_study": null,
+        "career_support": null,
+        "climate": null,
+        "dependent_visa": null,
+        "fast_track_option": null,
+        "housing": null,
+        "university_application_response_time_in_weeks": null,
+        "location_type": null
+      },
+      "sources": [
+        {
+          "source": "UCT",
+          "source_tier": 1,
+          "source_id": null,
+          "source_name": "uct",
+          "source_url": "https://www.uct.ac.za",
+          "scraped_at": "2026-04-25T12:58:59.183034+00:00",
+          "source_data_date": null,
+          "data_age_days": null,
+          "run_id": "extract_20260425_124827",
+          "external_ids_from_this_source": {},
+          "source_captured_data": {
+            "basic_info.name": "University of Cape Town",
+            "admissions.application_deadline": "31 July 2026",
+            "campus_type.ownership": "public",
+            "financials.tuition_currency": "ZAR",
+            "admissions.available_intakes": [
+              "summer"
+            ]
+          }
+        }
+      ],
+      "parent_university_id": null,
+      "parent_university_name": null,
+      "last_updated": "2026-04-25T12:58:59.183041+00:00",
+      "frequent_last_updated": null,
+      "dedup_meta": {
+        "domain_fingerprint": "ac.za",
+        "merge_history": [],
+        "confidence_score": 0.8,
+        "manual_review_flag": false,
+        "last_seen_at": {
+          "uct": "2026-04-25T12:58:59.183041+00:00"
+        },
+        "field_source": {
+          "basic_info.name": {
+            "source": "news.uct.ac.za",
+            "tier": 1,
+            "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+            "scraped_at": "2026-04-25T12:56:56.653233+00:00"
+          },
+          "admissions.application_deadline": {
+            "source": "news.uct.ac.za",
+            "tier": 1,
+            "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+            "scraped_at": "2026-04-25T12:56:56.653233+00:00"
+          },
+          "campus_type.ownership": {
+            "source": "news.uct.ac.za",
+            "tier": 1,
+            "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+            "scraped_at": "2026-04-25T12:56:56.653233+00:00"
+          },
+          "financials.tuition_currency": {
+            "source": "news.uct.ac.za",
+            "tier": 1,
+            "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+            "scraped_at": "2026-04-25T12:56:56.653233+00:00"
+          },
+          "admissions.available_intakes": {
+            "source": "uct.ac.za",
+            "tier": 1,
+            "url": "https://www.uct.ac.za/apply/how-to-apply",
+            "scraped_at": "2026-04-25T12:56:57.476735+00:00"
+          }
+        },
+        "discovered_via": "university_portal"
+      },
+      "original_language": "en",
+      "translated": false,
+      "data_completeness_score": 0.5942,
+      "meta": {
+        "data_completeness": "partial",
+        "created_at": "2026-04-25T12:58:59.182584+00:00",
+        "updated_at": "2026-04-25T12:58:59.183041+00:00",
+        "frequent_last_updated": "2026-04-25T12:58:59.182584+00:00",
+        "less_frequent_last_updated": "2026-04-25T12:58:59.182584+00:00"
+      },
+      "countryCode3": "zaf",
+      "nameClean": "university of cape town",
+      "fp1": "zaf|ac.za|university of cape town",
+      "fp2": "zaf|western cape|cape town|university of cape town",
+      "oldIds": [],
+      "_qa_issues": []
+    },
+    "evidence": {
+      "basic_info.name": [
+        {
+          "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+          "scraped_at": "2026-04-25T12:56:56.653233+00:00",
+          "value": "University of Cape Town"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/how-to-apply",
+          "scraped_at": "2026-04-25T12:56:57.476735+00:00",
+          "value": "University of Cape Town"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:57.785941+00:00",
+          "value": "University of Cape Town"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.105014+00:00",
+          "value": "University of Cape Town"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.424007+00:00",
+          "value": "University of Cape Town"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:58.746546+00:00",
+          "value": "University of Cape Town"
+        }
+      ],
+      "admissions.application_deadline": [
+        {
+          "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+          "scraped_at": "2026-04-25T12:56:56.653233+00:00",
+          "value": "31 July 2026"
+        }
+      ],
+      "campus_type.ownership": [
+        {
+          "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+          "scraped_at": "2026-04-25T12:56:56.653233+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/how-to-apply",
+          "scraped_at": "2026-04-25T12:56:57.476735+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:57.785941+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.105014+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.424007+00:00",
+          "value": "public"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:58.746546+00:00",
+          "value": "public"
+        }
+      ],
+      "financials.tuition_currency": [
+        {
+          "url": "https://www.news.uct.ac.za/news/videos/applications-admissions/",
+          "scraped_at": "2026-04-25T12:56:56.653233+00:00",
+          "value": "ZAR"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/how-to-apply",
+          "scraped_at": "2026-04-25T12:56:57.476735+00:00",
+          "value": "ZAR"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:57.785941+00:00",
+          "value": "ZAR"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.105014+00:00",
+          "value": "ZAR"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.424007+00:00",
+          "value": "ZAR"
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:58.746546+00:00",
+          "value": "ZAR"
+        }
+      ],
+      "admissions.available_intakes": [
+        {
+          "url": "https://www.uct.ac.za/apply/how-to-apply",
+          "scraped_at": "2026-04-25T12:56:57.476735+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:57.785941+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.105014+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/postgraduate",
+          "scraped_at": "2026-04-25T12:56:58.424007+00:00",
+          "value": [
+            "summer"
+          ]
+        },
+        {
+          "url": "https://www.uct.ac.za/apply/undergraduate",
+          "scraped_at": "2026-04-25T12:56:58.746546+00:00",
+          "value": [
+            "summer"
+          ]
+        }
+      ]
+    },
+    "coverage": {
+      "university_key": "uct",
+      "documents_crawled": 6,
+      "documents_extracted": 6,
+      "evidence_fields": 5,
+      "completeness_score": 0.5942,
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "quality_gate_passed": true,
+      "quality_gate_failures": [],
+      "model_routing": {
+        "available_models": [
+          "llama-3.1-8b-instant",
+          "llama-3.3-70b-versatile",
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b"
+        ],
+        "extraction": {
+          "normalizer_model": "llama-3.1-8b-instant",
+          "ambiguity_model": "llama-3.3-70b-versatile",
+          "ambiguity_confidence_threshold": 0.72
+        },
+        "translation": {
+          "cheap_model": "llama-3.1-8b-instant",
+          "hard_language_model": "llama-3.3-70b-versatile"
+        }
+      },
+      "llm_recovery": {
+        "provider": "none",
+        "stage": "fallback",
+        "reason": "all_fallbacks_failed",
+        "attempted_fields": [
+          "financials.tuition_international",
+          "financials.tuition_domestic",
+          "financials.room_and_board",
+          "financials.net_price",
+          "financials.financial_aid_pct",
+          "admissions_stats.sat_25th_percentile",
+          "admissions_stats.sat_75th_percentile",
+          "admissions_stats.act_25th_percentile",
+          "admissions_stats.act_75th_percentile",
+          "admissions.acceptance_rate",
+          "admissions.admission_type",
+          "admissions.application_fee",
+          "admissions.application_fee_currency",
+          "admissions.international_students.language_test_required",
+          "admissions.international_students.visa_required",
+          "admissions.international_students.visa_type",
+          "admissions.international_students.language_test_waiver_conditions",
+          "accreditation.0.body",
+          "accreditation.0.type",
+          "accreditation.0.accredited_since",
+          "accreditation.0.valid_until",
+          "academics.student_faculty_ratio",
+          "outcomes.graduation_rate",
+          "outcomes.continuation_rate",
+          "outcomes.employment_rate",
+          "outcomes.student_satisfaction",
+          "outcomes.placement_percentage",
+          "outcomes.avg_salary",
+          "outcomes.avg_salary_currency",
+          "student_life.enrollment.total_students",
+          "student_life.enrollment.undergraduate_students",
+          "student_life.enrollment.postgraduate_students",
+          "student_life.semesters.summer_start_date",
+          "student_life.semesters.winter_start_date",
+          "basic_info.description"
+        ],
+        "recovered_fields": 0,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199398, Requested 1428. Please try again in 5m56.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+        "ollama_error": "Connection error.",
+        "openrouter_attempts": [
+          {
+            "model": "openrouter/free",
+            "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777161600000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "meta-llama/llama-3.1-8b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          },
+          {
+            "model": "qwen/qwen-2.5-7b-instruct:free",
+            "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+          }
+        ]
+      }
+    },
+    "quality_gate_passed": true,
+    "completeness_score": 0.5942,
+    "updated_at": "2026-04-25T12:58:59.185687+00:00"
+  },
+  {
+    "id": "tribhuvan:extract_20260425_124412",
+    "university_key": "tribhuvan",
+    "run_id": "extract_20260425_124412",
+    "record": {
+      "_id": "tribhuvan:extract_20260425_124412",
+      "basic_info": {
+        "name": "Tribhuvan University",
+        "website": "https://tribhuvan-university.edu.np"
+      },
+      "extraction_error": "'NoneType' object has no attribute 'group'"
+    },
+    "evidence": {},
+    "coverage": {
+      "quality_gate_passed": false,
+      "quality_gate_failures": [
+        "'NoneType' object has no attribute 'group'"
+      ],
+      "completeness_score": 0.0,
+      "manual_review_flag": true,
+      "field_coverage": {}
+    },
+    "quality_gate_passed": false,
+    "completeness_score": 0.0,
+    "updated_at": "2026-04-25T12:46:30.000588+00:00"
+  },
+  {
+    "id": "tum:extract_20260425_124827",
+    "university_key": "tum",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "tum:extract_20260425_124827",
+      "basic_info": {
+        "name": "Technical University of Munich",
+        "website": "https://www.tum.de/en/studies/application/bachelors-degree-programs"
+      },
+      "extraction_error": "could not convert string to float: 'low'"
+    },
+    "evidence": {},
+    "coverage": {
+      "quality_gate_passed": false,
+      "quality_gate_failures": [
+        "could not convert string to float: 'low'"
+      ],
+      "completeness_score": 0.0,
+      "manual_review_flag": true,
+      "field_coverage": {}
+    },
+    "quality_gate_passed": false,
+    "completeness_score": 0.0,
+    "updated_at": "2026-04-25T12:54:17.424942+00:00"
+  },
+  {
+    "id": "tribhuvan:extract_20260425_124827",
+    "university_key": "tribhuvan",
+    "run_id": "extract_20260425_124827",
+    "record": {
+      "_id": "tribhuvan:extract_20260425_124827",
+      "basic_info": {
+        "name": "Tribhuvan University",
+        "website": "https://tribhuvan-university.edu.np"
+      },
+      "extraction_error": "'NoneType' object has no attribute 'group'"
+    },
+    "evidence": {},
+    "coverage": {
+      "quality_gate_passed": false,
+      "quality_gate_failures": [
+        "'NoneType' object has no attribute 'group'"
+      ],
+      "completeness_score": 0.0,
+      "manual_review_flag": true,
+      "field_coverage": {}
+    },
+    "quality_gate_passed": false,
+    "completeness_score": 0.0,
+    "updated_at": "2026-04-25T12:56:44.656413+00:00"
+  }
+]
