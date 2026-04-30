@@ -1,9 +1,0 @@
-{
-  "quality_gate_passed": false,
-  "quality_gate_failures": [
-    "'NoneType' object has no attribute 'group'"
-  ],
-  "completeness_score": 0.0,
-  "manual_review_flag": true,
-  "field_coverage": {}
-}

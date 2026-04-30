@@ -1,8 +1,0 @@
-{
-  "_id": "tum:extract_20260425_124827",
-  "basic_info": {
-    "name": "Technical University of Munich",
-    "website": "https://www.tum.de/en/studies/application/bachelors-degree-programs"
-  },
-  "extraction_error": "could not convert string to float: 'low'"
-}
