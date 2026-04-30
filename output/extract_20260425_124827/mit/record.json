@@ -1,0 +1,254 @@
+{
+  "_id": "usa|massachusetts|cambridge|massachusetts institute of technology",
+  "basic_info": {
+    "name": "Massachusetts Institute of Technology",
+    "name_original": null,
+    "name_normalized": null,
+    "institution_type": "university",
+    "slug": "massachusetts-institute-of-technology",
+    "website": "https://www.mit.edu",
+    "email": null,
+    "phone": null,
+    "description": "The world knows MIT for its pioneering research and innovative graduates. But from the very beginning, MIT has also offered a distinctive form of education, deeply informed by science and technology and founded on hands‑on research, real‑world problem solving, and a commitment to \"learning by doing.\" These principles inspire our teaching in every realm, from engineering, computing, architecture, and management to the natural and social sciences, the humanities, and the arts. We seek to lead in the responsible and ethical evolution of technologies that transform society.",
+    "affiliated_university": null,
+    "medium_of_instruction": "en",
+    "logo_url": null,
+    "university_aliases": [],
+    "university_vector_context": null,
+    "location": [
+      {
+        "address": null,
+        "city": "Cambridge",
+        "state": "Massachusetts",
+        "country": "United States",
+        "continent": "North America",
+        "zip": null,
+        "geonames_id": null,
+        "country_id": "US",
+        "state_id": null,
+        "city_id": null,
+        "country_vector_context": null,
+        "country_aliasing_vector": []
+      }
+    ]
+  },
+  "campus_type": {
+    "ownership": "private_non_profit",
+    "delivery_mode": "on_campus"
+  },
+  "financials": {
+    "tuition_domestic": null,
+    "tuition_international": null,
+    "tuition_currency": "USD",
+    "tuition_domestic_usd": null,
+    "tuition_international_usd": null,
+    "room_and_board": null,
+    "net_price": null,
+    "financial_aid_pct": null
+  },
+  "admissions_stats": {
+    "sat_25th_percentile": null,
+    "sat_75th_percentile": null,
+    "act_25th_percentile": null,
+    "act_75th_percentile": null
+  },
+  "status": "active",
+  "accreditation": [],
+  "academics": {
+    "student_faculty_ratio": null,
+    "programmes": [],
+    "all_programmes_list": {
+      "bachelors": [],
+      "masters": [],
+      "phd": [],
+      "diploma": [],
+      "certificate": [],
+      "culinary_skills": [],
+      "other": []
+    }
+  },
+  "admissions": {
+    "acceptance_rate": null,
+    "international_acceptance_rate": null,
+    "admission_type": null,
+    "application_deadline": null,
+    "application_opening_date": null,
+    "application_fee": null,
+    "application_fee_currency": null,
+    "application_fee_usd": null,
+    "program_dates_independent": false,
+    "available_intakes": [
+      "summer"
+    ],
+    "standardized_test_policy": "required",
+    "international_students": {
+      "visa_required": null,
+      "visa_type": null,
+      "language_test_required": null,
+      "language_test_waiver_conditions": null,
+      "qualifying_test_waiver": null,
+      "application_fee": null,
+      "application_fee_currency": null,
+      "application_fee_usd": null,
+      "general_eligibility": null,
+      "other_conditions": null,
+      "standardized_test_policy": null,
+      "special_quota_countries": {}
+    }
+  },
+  "outcomes": {
+    "graduation_rate": null,
+    "continuation_rate": null,
+    "employment_rate": null,
+    "student_satisfaction": null,
+    "median_earnings_after_3_years": null,
+    "median_earnings_after_5_years": null,
+    "median_earnings_after_6_years": null,
+    "median_earnings_after_6_years_currency": null,
+    "median_earnings_after_6_years_usd": null,
+    "avg_salary": null,
+    "avg_salary_currency": null,
+    "avg_salary_usd": null,
+    "placement_percentage": null
+  },
+  "student_life": {
+    "semesters": {
+      "summer_start_date": null,
+      "winter_start_date": null
+    },
+    "enrollment": {
+      "undergraduate_students": null,
+      "postgraduate_students": null,
+      "phd_students": null,
+      "vocational_students": null,
+      "total_students": null,
+      "full_time_undergrads": null,
+      "part_time_undergrads": null
+    }
+  },
+  "additional_fields": {
+    "living_costs": {
+      "average_per_year": null,
+      "average_per_year_currency": null,
+      "average_per_year_usd": null,
+      "on_campus_accommodation": null,
+      "on_campus_accommodation_currency": null,
+      "on_campus_accommodation_usd": null,
+      "off_campus_support": null
+    },
+    "rankings": {
+      "qs_world": null,
+      "qs_world_year": null,
+      "qs_world_date": null,
+      "times": null,
+      "times_year": null,
+      "times_date": null,
+      "nirf": null,
+      "nirf_date": null,
+      "other_rankings": null,
+      "other_rankings_rank": null,
+      "other_rankings_year": null
+    },
+    "age_limit": null,
+    "campus_size": null,
+    "industry_tieups": null,
+    "international_student_ratio": null,
+    "internship": null,
+    "on_campus_jobs": null,
+    "post_study_work": null,
+    "scholarship_details": null,
+    "work_while_study": null,
+    "career_support": null,
+    "climate": null,
+    "dependent_visa": null,
+    "fast_track_option": null,
+    "housing": null,
+    "university_application_response_time_in_weeks": null,
+    "location_type": null
+  },
+  "sources": [
+    {
+      "source": "MIT",
+      "source_tier": 1,
+      "source_id": null,
+      "source_name": "mit",
+      "source_url": "https://www.mit.edu",
+      "scraped_at": "2026-04-25T12:51:24.655569+00:00",
+      "source_data_date": null,
+      "data_age_days": null,
+      "run_id": "extract_20260425_124827",
+      "external_ids_from_this_source": {},
+      "source_captured_data": {
+        "basic_info.name": "Massachusetts Institute of Technology",
+        "admissions.available_intakes": [
+          "summer"
+        ],
+        "campus_type.ownership": "private_non_profit",
+        "admissions.standardized_test_policy": "required",
+        "basic_info.description": "The world knows MIT for its pioneering research and innovative graduates. But from the very beginning, MIT has also offered a distinctive form of education, deeply informed by science and technology and founded on hands‑on research, real‑world problem solving, and a commitment to \"learning by doing.\" These principles inspire our teaching in every realm, from engineering, computing, architecture, and management to the natural and social sciences, the humanities, and the arts. We seek to lead in the responsible and ethical evolution of technologies that transform society."
+      }
+    }
+  ],
+  "parent_university_id": null,
+  "parent_university_name": null,
+  "last_updated": "2026-04-25T12:51:24.655576+00:00",
+  "frequent_last_updated": null,
+  "dedup_meta": {
+    "domain_fingerprint": "mit.edu",
+    "merge_history": [],
+    "confidence_score": 0.8,
+    "manual_review_flag": false,
+    "last_seen_at": {
+      "mit": "2026-04-25T12:51:24.655576+00:00"
+    },
+    "field_source": {
+      "basic_info.name": {
+        "source": "catalog.mit.edu",
+        "tier": 1,
+        "url": "https://catalog.mit.edu",
+        "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+      },
+      "admissions.available_intakes": {
+        "source": "catalog.mit.edu",
+        "tier": 1,
+        "url": "https://catalog.mit.edu",
+        "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+      },
+      "campus_type.ownership": {
+        "source": "catalog.mit.edu",
+        "tier": 1,
+        "url": "https://catalog.mit.edu",
+        "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+      },
+      "admissions.standardized_test_policy": {
+        "source": "catalog.mit.edu",
+        "tier": 1,
+        "url": "https://catalog.mit.edu",
+        "scraped_at": "2026-04-25T12:49:03.054497+00:00"
+      },
+      "basic_info.description": {
+        "source": "llm:none",
+        "tier": 5,
+        "url": "llm://none/mit",
+        "scraped_at": "2026-04-25T12:51:24.655202+00:00"
+      }
+    },
+    "discovered_via": "university_portal"
+  },
+  "original_language": "en",
+  "translated": false,
+  "data_completeness_score": 0.5942,
+  "meta": {
+    "data_completeness": "partial",
+    "created_at": "2026-04-25T12:51:24.655341+00:00",
+    "updated_at": "2026-04-25T12:51:24.655576+00:00",
+    "frequent_last_updated": "2026-04-25T12:51:24.655341+00:00",
+    "less_frequent_last_updated": "2026-04-25T12:51:24.655341+00:00"
+  },
+  "countryCode3": "usa",
+  "nameClean": "massachusetts institute of technology",
+  "fp1": "usa|mit.edu|massachusetts institute of technology",
+  "fp2": "usa|massachusetts|cambridge|massachusetts institute of technology",
+  "oldIds": [],
+  "_qa_issues": []
+}

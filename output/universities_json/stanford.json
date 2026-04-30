@@ -1,0 +1,462 @@
+{
+  "id": "usa|california|stanford|stanford university",
+  "university_key": "stanford",
+  "run_id": "extract_20260425_124827",
+  "record": {
+    "_id": "usa|california|stanford|stanford university",
+    "basic_info": {
+      "name": "Stanford University",
+      "name_original": null,
+      "name_normalized": null,
+      "institution_type": "university",
+      "slug": "stanford-university",
+      "website": "https://www.stanford.edu",
+      "email": null,
+      "phone": null,
+      "description": null,
+      "affiliated_university": null,
+      "medium_of_instruction": "en",
+      "logo_url": null,
+      "university_aliases": [],
+      "university_vector_context": null,
+      "location": [
+        {
+          "address": null,
+          "city": "Stanford",
+          "state": "California",
+          "country": "United States",
+          "continent": "North America",
+          "zip": null,
+          "geonames_id": null,
+          "country_id": "US",
+          "state_id": null,
+          "city_id": null,
+          "country_vector_context": null,
+          "country_aliasing_vector": []
+        }
+      ]
+    },
+    "campus_type": {
+      "ownership": "private_non_profit",
+      "delivery_mode": "on_campus"
+    },
+    "financials": {
+      "tuition_domestic": null,
+      "tuition_international": null,
+      "tuition_currency": "USD",
+      "tuition_domestic_usd": null,
+      "tuition_international_usd": null,
+      "room_and_board": null,
+      "net_price": null,
+      "financial_aid_pct": null
+    },
+    "admissions_stats": {
+      "sat_25th_percentile": null,
+      "sat_75th_percentile": null,
+      "act_25th_percentile": null,
+      "act_75th_percentile": null
+    },
+    "status": "active",
+    "accreditation": [],
+    "academics": {
+      "student_faculty_ratio": null,
+      "programmes": [],
+      "all_programmes_list": {
+        "bachelors": [],
+        "masters": [],
+        "phd": [],
+        "diploma": [],
+        "certificate": [],
+        "culinary_skills": [],
+        "other": []
+      }
+    },
+    "admissions": {
+      "acceptance_rate": null,
+      "international_acceptance_rate": null,
+      "admission_type": null,
+      "application_deadline": null,
+      "application_opening_date": null,
+      "application_fee": null,
+      "application_fee_currency": null,
+      "application_fee_usd": null,
+      "program_dates_independent": false,
+      "available_intakes": null,
+      "standardized_test_policy": "required",
+      "international_students": {
+        "visa_required": null,
+        "visa_type": null,
+        "language_test_required": null,
+        "language_test_waiver_conditions": null,
+        "qualifying_test_waiver": null,
+        "application_fee": null,
+        "application_fee_currency": null,
+        "application_fee_usd": null,
+        "general_eligibility": null,
+        "other_conditions": null,
+        "standardized_test_policy": null,
+        "special_quota_countries": {}
+      }
+    },
+    "outcomes": {
+      "graduation_rate": null,
+      "continuation_rate": null,
+      "employment_rate": null,
+      "student_satisfaction": null,
+      "median_earnings_after_3_years": null,
+      "median_earnings_after_5_years": null,
+      "median_earnings_after_6_years": null,
+      "median_earnings_after_6_years_currency": null,
+      "median_earnings_after_6_years_usd": null,
+      "avg_salary": null,
+      "avg_salary_currency": null,
+      "avg_salary_usd": null,
+      "placement_percentage": null
+    },
+    "student_life": {
+      "semesters": {
+        "summer_start_date": null,
+        "winter_start_date": null
+      },
+      "enrollment": {
+        "undergraduate_students": null,
+        "postgraduate_students": null,
+        "phd_students": null,
+        "vocational_students": null,
+        "total_students": null,
+        "full_time_undergrads": null,
+        "part_time_undergrads": null
+      }
+    },
+    "additional_fields": {
+      "living_costs": {
+        "average_per_year": null,
+        "average_per_year_currency": null,
+        "average_per_year_usd": null,
+        "on_campus_accommodation": null,
+        "on_campus_accommodation_currency": null,
+        "on_campus_accommodation_usd": null,
+        "off_campus_support": null
+      },
+      "rankings": {
+        "qs_world": null,
+        "qs_world_year": null,
+        "qs_world_date": null,
+        "times": null,
+        "times_year": null,
+        "times_date": null,
+        "nirf": null,
+        "nirf_date": null,
+        "other_rankings": null,
+        "other_rankings_rank": null,
+        "other_rankings_year": null
+      },
+      "age_limit": null,
+      "campus_size": null,
+      "industry_tieups": null,
+      "international_student_ratio": null,
+      "internship": null,
+      "on_campus_jobs": null,
+      "post_study_work": null,
+      "scholarship_details": null,
+      "work_while_study": null,
+      "career_support": null,
+      "climate": null,
+      "dependent_visa": null,
+      "fast_track_option": null,
+      "housing": null,
+      "university_application_response_time_in_weeks": null,
+      "location_type": null
+    },
+    "sources": [
+      {
+        "source": "STANFORD",
+        "source_tier": 1,
+        "source_id": null,
+        "source_name": "stanford",
+        "source_url": "https://www.stanford.edu",
+        "scraped_at": "2026-04-25T12:51:03.107439+00:00",
+        "source_data_date": null,
+        "data_age_days": null,
+        "run_id": "extract_20260425_124827",
+        "external_ids_from_this_source": {},
+        "source_captured_data": {
+          "basic_info.name": "Stanford University",
+          "campus_type.ownership": "private_non_profit",
+          "campus_type.delivery_mode": "on_campus",
+          "admissions.standardized_test_policy": "required"
+        }
+      }
+    ],
+    "parent_university_id": null,
+    "parent_university_name": null,
+    "last_updated": "2026-04-25T12:51:03.107447+00:00",
+    "frequent_last_updated": null,
+    "dedup_meta": {
+      "domain_fingerprint": "stanford.edu",
+      "merge_history": [],
+      "confidence_score": 0.8,
+      "manual_review_flag": false,
+      "last_seen_at": {
+        "stanford": "2026-04-25T12:51:03.107447+00:00"
+      },
+      "field_source": {
+        "basic_info.name": {
+          "source": "stanford.edu",
+          "tier": 1,
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+        },
+        "campus_type.ownership": {
+          "source": "stanford.edu",
+          "tier": 1,
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+        },
+        "campus_type.delivery_mode": {
+          "source": "stanford.edu",
+          "tier": 1,
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+        },
+        "admissions.standardized_test_policy": {
+          "source": "stanford.edu",
+          "tier": 1,
+          "url": "https://www.stanford.edu/programs/",
+          "scraped_at": "2026-04-25T12:49:01.034343+00:00"
+        }
+      },
+      "discovered_via": "university_portal"
+    },
+    "original_language": "en",
+    "translated": false,
+    "data_completeness_score": 0.5362,
+    "meta": {
+      "data_completeness": "partial",
+      "created_at": "2026-04-25T12:51:03.106982+00:00",
+      "updated_at": "2026-04-25T12:51:03.107447+00:00",
+      "frequent_last_updated": "2026-04-25T12:51:03.106982+00:00",
+      "less_frequent_last_updated": "2026-04-25T12:51:03.106982+00:00"
+    },
+    "countryCode3": "usa",
+    "nameClean": "stanford university",
+    "fp1": "usa|stanford.edu|stanford university",
+    "fp2": "usa|california|stanford|stanford university",
+    "oldIds": [],
+    "_qa_issues": []
+  },
+  "evidence": {
+    "basic_info.name": [
+      {
+        "url": "https://www.stanford.edu/programs/",
+        "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+        "value": "Stanford University"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+        "value": "Stanford University"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+        "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+        "value": "Stanford University"
+      },
+      {
+        "url": "https://bulletin.stanford.edu/programs",
+        "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+        "value": "Stanford University"
+      },
+      {
+        "url": "https://bulletin.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+        "value": "Stanford University"
+      }
+    ],
+    "campus_type.ownership": [
+      {
+        "url": "https://www.stanford.edu/programs/",
+        "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+        "value": "private_non_profit"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+        "value": "private_non_profit"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+        "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+        "value": "private_non_profit"
+      },
+      {
+        "url": "https://bulletin.stanford.edu/programs",
+        "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+        "value": "private_non_profit"
+      },
+      {
+        "url": "https://bulletin.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+        "value": "private_non_profit"
+      }
+    ],
+    "campus_type.delivery_mode": [
+      {
+        "url": "https://www.stanford.edu/programs/",
+        "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+        "value": "on_campus"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+        "value": "on_campus"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+        "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+        "value": "on_campus"
+      },
+      {
+        "url": "https://bulletin.stanford.edu/programs",
+        "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+        "value": "on_campus"
+      },
+      {
+        "url": "https://bulletin.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+        "value": "on_campus"
+      }
+    ],
+    "admissions.standardized_test_policy": [
+      {
+        "url": "https://www.stanford.edu/programs/",
+        "scraped_at": "2026-04-25T12:49:01.034343+00:00",
+        "value": "required"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:02.709805+00:00",
+        "value": "required"
+      },
+      {
+        "url": "https://explorecourses.stanford.edu/search?view=catalog&q=&filter-departmentcode-MATH=on",
+        "scraped_at": "2026-04-25T12:49:03.041608+00:00",
+        "value": "required"
+      },
+      {
+        "url": "https://bulletin.stanford.edu/programs",
+        "scraped_at": "2026-04-25T12:49:03.615118+00:00",
+        "value": "required"
+      },
+      {
+        "url": "https://bulletin.stanford.edu",
+        "scraped_at": "2026-04-25T12:49:04.676789+00:00",
+        "value": "required"
+      }
+    ]
+  },
+  "coverage": {
+    "university_key": "stanford",
+    "documents_crawled": 5,
+    "documents_extracted": 5,
+    "evidence_fields": 4,
+    "completeness_score": 0.5362,
+    "confidence_score": 0.8,
+    "manual_review_flag": false,
+    "quality_gate_passed": true,
+    "quality_gate_failures": [],
+    "model_routing": {
+      "available_models": [
+        "llama-3.1-8b-instant",
+        "llama-3.3-70b-versatile",
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b"
+      ],
+      "extraction": {
+        "normalizer_model": "llama-3.1-8b-instant",
+        "ambiguity_model": "llama-3.3-70b-versatile",
+        "ambiguity_confidence_threshold": 0.72
+      },
+      "translation": {
+        "cheap_model": "llama-3.1-8b-instant",
+        "hard_language_model": "llama-3.3-70b-versatile"
+      }
+    },
+    "llm_recovery": {
+      "provider": "none",
+      "stage": "fallback",
+      "reason": "all_fallbacks_failed",
+      "attempted_fields": [
+        "financials.tuition_international",
+        "financials.tuition_domestic",
+        "financials.tuition_currency",
+        "financials.room_and_board",
+        "financials.net_price",
+        "financials.financial_aid_pct",
+        "admissions_stats.sat_25th_percentile",
+        "admissions_stats.sat_75th_percentile",
+        "admissions_stats.act_25th_percentile",
+        "admissions_stats.act_75th_percentile",
+        "admissions.application_deadline",
+        "admissions.acceptance_rate",
+        "admissions.admission_type",
+        "admissions.available_intakes",
+        "admissions.application_fee",
+        "admissions.application_fee_currency",
+        "admissions.international_students.language_test_required",
+        "admissions.international_students.visa_required",
+        "admissions.international_students.visa_type",
+        "admissions.international_students.language_test_waiver_conditions",
+        "accreditation.0.body",
+        "accreditation.0.type",
+        "accreditation.0.accredited_since",
+        "accreditation.0.valid_until",
+        "academics.student_faculty_ratio",
+        "outcomes.graduation_rate",
+        "outcomes.continuation_rate",
+        "outcomes.employment_rate",
+        "outcomes.student_satisfaction",
+        "outcomes.placement_percentage",
+        "outcomes.avg_salary",
+        "outcomes.avg_salary_currency",
+        "student_life.enrollment.total_students",
+        "student_life.enrollment.undergraduate_students",
+        "student_life.enrollment.postgraduate_students",
+        "student_life.semesters.summer_start_date",
+        "student_life.semesters.winter_start_date",
+        "basic_info.description"
+      ],
+      "recovered_fields": 0,
+      "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+      "ollama_error": "Connection error.",
+      "openrouter_attempts": [
+        {
+          "model": "openrouter/free",
+          "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121400000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        },
+        {
+          "model": "meta-llama/llama-3.1-8b-instruct:free",
+          "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        },
+        {
+          "model": "qwen/qwen-2.5-7b-instruct:free",
+          "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        },
+        {
+          "model": "openrouter/free",
+          "error": "Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'qwen/qwen3-next-80b-a3b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Venice', 'is_byok': False}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        },
+        {
+          "model": "meta-llama/llama-3.1-8b-instruct:free",
+          "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        },
+        {
+          "model": "qwen/qwen-2.5-7b-instruct:free",
+          "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+        }
+      ],
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7929, Requested 1342. Please try again in 9.532499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  "updated_at": "2026-04-25T12:51:03.108721+00:00"
+}

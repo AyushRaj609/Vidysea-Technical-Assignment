@@ -1,0 +1,105 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:06.975198+00:00",
+      "value": "University of Oxford"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:07.012656+00:00",
+      "value": "University of Oxford"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.016740+00:00",
+      "value": "University of Oxford"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.044680+00:00",
+      "value": "University of Oxford"
+    },
+    {
+      "url": "https://www.graduate.ox.ac.uk/courses",
+      "scraped_at": "2026-04-25T11:20:09.033305+00:00",
+      "value": "University of Oxford"
+    }
+  ],
+  "campus_type.ownership": [
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:06.975198+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:07.012656+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.016740+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.044680+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.graduate.ox.ac.uk/courses",
+      "scraped_at": "2026-04-25T11:20:09.033305+00:00",
+      "value": "public"
+    }
+  ],
+  "financials.tuition_currency": [
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:06.975198+00:00",
+      "value": "GBP"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:07.012656+00:00",
+      "value": "GBP"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.016740+00:00",
+      "value": "GBP"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.044680+00:00",
+      "value": "GBP"
+    },
+    {
+      "url": "https://www.graduate.ox.ac.uk/courses",
+      "scraped_at": "2026-04-25T11:20:09.033305+00:00",
+      "value": "GBP"
+    }
+  ],
+  "status": [
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:06.975198+00:00",
+      "value": "active"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/courses-listing",
+      "scraped_at": "2026-04-25T11:20:07.012656+00:00",
+      "value": "active"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.016740+00:00",
+      "value": "active"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing",
+      "scraped_at": "2026-04-25T11:20:07.044680+00:00",
+      "value": "active"
+    }
+  ]
+}

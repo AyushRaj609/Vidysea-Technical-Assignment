@@ -1,0 +1,101 @@
+{
+  "university_key": "iitb",
+  "documents_crawled": 5,
+  "documents_extracted": 5,
+  "evidence_fields": 7,
+  "completeness_score": 0.5507,
+  "confidence_score": 0.8,
+  "manual_review_flag": false,
+  "quality_gate_passed": true,
+  "quality_gate_failures": [],
+  "model_routing": {
+    "available_models": [
+      "llama-3.1-8b-instant",
+      "llama-3.3-70b-versatile",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "extraction": {
+      "normalizer_model": "llama-3.1-8b-instant",
+      "ambiguity_model": "llama-3.3-70b-versatile",
+      "ambiguity_confidence_threshold": 0.72
+    },
+    "translation": {
+      "cheap_model": "llama-3.1-8b-instant",
+      "hard_language_model": "llama-3.3-70b-versatile"
+    }
+  },
+  "llm_recovery": {
+    "provider": "none",
+    "stage": "fallback",
+    "reason": "all_fallbacks_failed",
+    "attempted_fields": [
+      "financials.tuition_international",
+      "financials.tuition_domestic",
+      "financials.room_and_board",
+      "financials.net_price",
+      "financials.financial_aid_pct",
+      "admissions_stats.sat_25th_percentile",
+      "admissions_stats.sat_75th_percentile",
+      "admissions_stats.act_25th_percentile",
+      "admissions_stats.act_75th_percentile",
+      "admissions.application_deadline",
+      "admissions.acceptance_rate",
+      "admissions.admission_type",
+      "admissions.application_fee",
+      "admissions.application_fee_currency",
+      "admissions.international_students.language_test_required",
+      "admissions.international_students.visa_required",
+      "admissions.international_students.visa_type",
+      "admissions.international_students.language_test_waiver_conditions",
+      "accreditation.0.body",
+      "accreditation.0.type",
+      "accreditation.0.accredited_since",
+      "accreditation.0.valid_until",
+      "academics.student_faculty_ratio",
+      "outcomes.graduation_rate",
+      "outcomes.continuation_rate",
+      "outcomes.employment_rate",
+      "outcomes.student_satisfaction",
+      "outcomes.placement_percentage",
+      "outcomes.avg_salary",
+      "outcomes.avg_salary_currency",
+      "student_life.enrollment.total_students",
+      "student_life.enrollment.undergraduate_students",
+      "student_life.enrollment.postgraduate_students",
+      "student_life.semesters.summer_start_date",
+      "student_life.semesters.winter_start_date",
+      "basic_info.description"
+    ],
+    "recovered_fields": 0,
+    "groq_compound_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `groq/compound` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on requests per day (RPD): Limit 250, Used 250, Requested 1. Please try again in 5m45.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'requests', 'code': 'rate_limit_exceeded'}}",
+    "openrouter_attempts": [
+      {
+        "model": "openrouter/free",
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121700000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      },
+      {
+        "model": "meta-llama/llama-3.1-8b-instruct:free",
+        "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      },
+      {
+        "model": "qwen/qwen-2.5-7b-instruct:free",
+        "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      },
+      {
+        "model": "openrouter/free",
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1777121820000'}, 'provider_name': None}}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      },
+      {
+        "model": "meta-llama/llama-3.1-8b-instruct:free",
+        "error": "Error code: 404 - {'error': {'message': 'No endpoints found for meta-llama/llama-3.1-8b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      },
+      {
+        "model": "qwen/qwen-2.5-7b-instruct:free",
+        "error": "Error code: 404 - {'error': {'message': 'No endpoints found for qwen/qwen-2.5-7b-instruct:free.', 'code': 404}, 'user_id': 'user_3CqcONg0z7u8GoNA5xTjZH2mhk7'}"
+      }
+    ],
+    "ollama_error": "Connection error.",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j0k0zxbsf9194c026szd1t85` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198351, Requested 2548. Please try again in 6m28.368s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://nusbulletin.nus.edu.sg",
+      "scraped_at": "2026-04-25T11:20:54.427958+00:00",
+      "value": "National University of Singapore"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.599900+00:00",
+      "value": "National University of Singapore"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate",
+      "scraped_at": "2026-04-25T11:20:54.601110+00:00",
+      "value": "National University of Singapore"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+      "scraped_at": "2026-04-25T11:20:54.601778+00:00",
+      "value": "National University of Singapore"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.620850+00:00",
+      "value": "National University of Singapore"
+    }
+  ],
+  "campus_type.ownership": [
+    {
+      "url": "https://nusbulletin.nus.edu.sg",
+      "scraped_at": "2026-04-25T11:20:54.427958+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.599900+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate",
+      "scraped_at": "2026-04-25T11:20:54.601110+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+      "scraped_at": "2026-04-25T11:20:54.601778+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.620850+00:00",
+      "value": "public"
+    }
+  ],
+  "financials.tuition_currency": [
+    {
+      "url": "https://nusbulletin.nus.edu.sg",
+      "scraped_at": "2026-04-25T11:20:54.427958+00:00",
+      "value": "SGD"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.599900+00:00",
+      "value": "SGD"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate",
+      "scraped_at": "2026-04-25T11:20:54.601110+00:00",
+      "value": "SGD"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+      "scraped_at": "2026-04-25T11:20:54.601778+00:00",
+      "value": "SGD"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "scraped_at": "2026-04-25T11:20:54.620850+00:00",
+      "value": "SGD"
+    }
+  ],
+  "status": [
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate",
+      "scraped_at": "2026-04-25T11:20:54.601110+00:00",
+      "value": "active"
+    },
+    {
+      "url": "https://www.nus.edu.sg/admissions/graduate/graduate-programmes-by-coursework",
+      "scraped_at": "2026-04-25T11:20:54.601778+00:00",
+      "value": "active"
+    }
+  ]
+}

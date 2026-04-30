@@ -1,0 +1,54 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://catalog.mit.edu",
+      "scraped_at": "2026-04-25T11:20:09.301930+00:00",
+      "value": "Massachusetts Institute of Technology"
+    },
+    {
+      "url": "https://catalog.mit.edu/schools/",
+      "scraped_at": "2026-04-25T11:20:10.442670+00:00",
+      "value": "Massachusetts Institute of Technology"
+    }
+  ],
+  "admissions.available_intakes": [
+    {
+      "url": "https://catalog.mit.edu",
+      "scraped_at": "2026-04-25T11:20:09.301930+00:00",
+      "value": [
+        "summer"
+      ]
+    },
+    {
+      "url": "https://catalog.mit.edu/schools/",
+      "scraped_at": "2026-04-25T11:20:10.442670+00:00",
+      "value": [
+        "summer"
+      ]
+    }
+  ],
+  "campus_type.ownership": [
+    {
+      "url": "https://catalog.mit.edu",
+      "scraped_at": "2026-04-25T11:20:09.301930+00:00",
+      "value": "private_non_profit"
+    },
+    {
+      "url": "https://catalog.mit.edu/schools/",
+      "scraped_at": "2026-04-25T11:20:10.442670+00:00",
+      "value": "private_non_profit"
+    }
+  ],
+  "admissions.standardized_test_policy": [
+    {
+      "url": "https://catalog.mit.edu",
+      "scraped_at": "2026-04-25T11:20:09.301930+00:00",
+      "value": "required"
+    },
+    {
+      "url": "https://catalog.mit.edu/schools/",
+      "scraped_at": "2026-04-25T11:20:10.442670+00:00",
+      "value": "required"
+    }
+  ]
+}

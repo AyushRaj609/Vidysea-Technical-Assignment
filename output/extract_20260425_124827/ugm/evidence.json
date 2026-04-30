@@ -1,0 +1,153 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/en/study/",
+      "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+      "value": "Universitas Gadjah Mada"
+    }
+  ],
+  "basic_info.name_original": [
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": "Universitas Gadjah Mada"
+    },
+    {
+      "url": "https://ugm.ac.id/en/study/",
+      "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+      "value": "Universitas Gadjah Mada"
+    }
+  ],
+  "original_language": [
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+      "value": "id"
+    },
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+      "value": "id"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": "id"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": "id"
+    },
+    {
+      "url": "https://ugm.ac.id/en/study/",
+      "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+      "value": "id"
+    }
+  ],
+  "translated": [
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+      "value": true
+    },
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+      "value": true
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": true
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": true
+    },
+    {
+      "url": "https://ugm.ac.id/en/study/",
+      "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+      "value": true
+    }
+  ],
+  "financials.tuition_currency": [
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:40.916513+00:00",
+      "value": "IDR"
+    },
+    {
+      "url": "https://ugm.ac.id/en/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.231583+00:00",
+      "value": "IDR"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": "IDR"
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": "IDR"
+    },
+    {
+      "url": "https://ugm.ac.id/en/study/",
+      "scraped_at": "2026-04-25T12:54:42.053661+00:00",
+      "value": "IDR"
+    }
+  ],
+  "admissions.available_intakes": [
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.524127+00:00",
+      "value": [
+        "summer"
+      ]
+    },
+    {
+      "url": "https://ugm.ac.id/id/prodi/",
+      "scraped_at": "2026-04-25T12:54:41.665951+00:00",
+      "value": [
+        "summer"
+      ]
+    }
+  ]
+}

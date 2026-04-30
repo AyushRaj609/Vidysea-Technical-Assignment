@@ -1,0 +1,24 @@
+{
+  "id": "tribhuvan:extract_20260425_124827",
+  "university_key": "tribhuvan",
+  "run_id": "extract_20260425_124827",
+  "record": {
+    "_id": "tribhuvan:extract_20260425_124827",
+    "basic_info": {
+      "name": "Tribhuvan University",
+      "website": "https://tribhuvan-university.edu.np"
+    },
+    "extraction_error": "'NoneType' object has no attribute 'group'"
+  },
+  "evidence": {},
+  "coverage": {
+    "quality_gate_passed": false,
+    "quality_gate_failures": [
+      "'NoneType' object has no attribute 'group'"
+    ],
+    "completeness_score": 0.0,
+    "manual_review_flag": true,
+    "field_coverage": {}
+  },
+  "updated_at": "2026-04-25T12:56:44.655939+00:00"
+}

@@ -1,0 +1,140 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+      "value": "Technical University of Munich"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+      "value": "Technical University of Munich"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+      "value": "Technical University of Munich"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+      "value": "Technical University of Munich"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/degree-programs",
+      "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+      "value": "Technical University of Munich"
+    }
+  ],
+  "basic_info.name_original": [
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+      "value": "Technische Universität München"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+      "value": "Technische Universität München"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+      "value": "Technische Universität München"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+      "value": "Technische Universität München"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/degree-programs",
+      "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+      "value": "Technische Universität München"
+    }
+  ],
+  "campus_type.ownership": [
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+      "value": "public"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/degree-programs",
+      "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+      "value": "public"
+    }
+  ],
+  "financials.tuition_currency": [
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:52.038011+00:00",
+      "value": "EUR"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+      "scraped_at": "2026-04-25T12:25:53.192716+00:00",
+      "value": "EUR"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+      "value": "EUR"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+      "value": "EUR"
+    },
+    {
+      "url": "https://www.tum.de/en/studies/degree-programs",
+      "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+      "value": "EUR"
+    }
+  ],
+  "admissions.available_intakes": [
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.185577+00:00",
+      "value": [
+        "fall",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    },
+    {
+      "url": "https://www.tum.de/en/studies/application/masters-degree-programs",
+      "scraped_at": "2026-04-25T12:25:55.590474+00:00",
+      "value": [
+        "fall",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    },
+    {
+      "url": "https://www.tum.de/en/studies/degree-programs",
+      "scraped_at": "2026-04-25T12:25:56.633315+00:00",
+      "value": [
+        "summer",
+        "winter"
+      ]
+    }
+  ]
+}

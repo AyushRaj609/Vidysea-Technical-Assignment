@@ -1,0 +1,138 @@
+{
+  "basic_info.name": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": "Waseda University"
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": "Waseda University"
+    },
+    {
+      "url": "https://www.waseda.jp/top/academics",
+      "scraped_at": "2026-04-25T12:25:53.053721+00:00",
+      "value": "Waseda University"
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": "Waseda University"
+    }
+  ],
+  "admissions.available_intakes": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": [
+        "fall"
+      ]
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": [
+        "fall"
+      ]
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": [
+        "fall",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    }
+  ],
+  "basic_info.name_original": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": "早稲田大学"
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": "早稲田大学"
+    },
+    {
+      "url": "https://www.waseda.jp/top/academics",
+      "scraped_at": "2026-04-25T12:25:53.053721+00:00",
+      "value": "早稲田大学"
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": "早稲田大学"
+    }
+  ],
+  "original_language": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": "ja"
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": "ja"
+    },
+    {
+      "url": "https://www.waseda.jp/top/academics",
+      "scraped_at": "2026-04-25T12:25:53.053721+00:00",
+      "value": "ja"
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": "ja"
+    }
+  ],
+  "translated": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": true
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": true
+    },
+    {
+      "url": "https://www.waseda.jp/top/academics",
+      "scraped_at": "2026-04-25T12:25:53.053721+00:00",
+      "value": true
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": true
+    }
+  ],
+  "financials.tuition_currency": [
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.797822+00:00",
+      "value": "JPY"
+    },
+    {
+      "url": "https://www.waseda.jp/top/en/academics/programs",
+      "scraped_at": "2026-04-25T12:25:52.973846+00:00",
+      "value": "JPY"
+    },
+    {
+      "url": "https://www.waseda.jp/top/academics",
+      "scraped_at": "2026-04-25T12:25:53.053721+00:00",
+      "value": "JPY"
+    },
+    {
+      "url": "https://www.waseda.jp/fpse/gsps/en/students/program",
+      "scraped_at": "2026-04-25T12:25:54.534168+00:00",
+      "value": "JPY"
+    }
+  ]
+}
